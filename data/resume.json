@@ -18,14 +18,14 @@
    ]
   }
  ],
- "maj": "2026-12-01T08:11:27+00:00",
+ "maj": "2026-12-01T08:41:18+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -46,11 +46,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 90.75,
    "dernier_prix_ok": 90.75,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -71,11 +71,11 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -97,11 +97,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -122,11 +122,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -147,11 +147,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -222,11 +222,11 @@
    "vendeur": null
   },
   "cm": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 245.38,
    "dernier_prix_ok": 245.38,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -247,11 +247,11 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "cpu": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 329.75,
    "dernier_prix_ok": 329.75,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -322,22 +322,22 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
-   "dernier_prix_connu": 1495.04,
-   "dernier_prix_ok": 1495.04,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
+   "dernier_prix_connu": 1445.45,
+   "dernier_prix_ok": 1445.45,
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
-   "htva": 1495.04,
+   "htva": 1445.45,
    "image": "https://image.coolblue.nl/500x500/products/2149549",
    "marchand": "Coolblue (BE)",
    "methode": "JSON-LD",
    "mpn": null,
    "nom": "ASUS TUF Gaming GeForce RTX 5070 Ti OC 16 Go",
    "note": "nom conforme (identifiant absent de la page)",
-   "prix": 1809.0,
+   "prix": 1749.0,
    "produit": "gpu",
    "statut": "ok",
    "test": false,
@@ -347,11 +347,11 @@
    "vendeur": null
   },
   "ram": {
-   "date_prix_connu": "2026-12-01T08:11:27+00:00",
-   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "date_prix_connu": "2026-12-01T08:41:18+00:00",
+   "dernier_ok": "2026-12-01T08:41:18+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-01T08:11:27+00:00",
+   "derniere_verif": "2026-12-01T08:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -700,7 +700,7 @@
     "percentile": 0
    },
    "sous_plafond": false,
-   "var_derniere": 16.53,
+   "var_derniere": 0.0,
    "var_veille": 16.53,
    "verdict": "pas intéressant",
    "volatilite_pct": 1.1
@@ -756,28 +756,28 @@
    "volatilite_pct": 0.0
   },
   "gpu": {
-   "ecart_eur": 495.04,
-   "ecart_pct": 49.5,
+   "ecart_eur": 445.45,
+   "ecart_pct": 44.5,
    "historique_jours": 20,
    "historique_suffisant": true,
    "max7": 1495.04,
-   "med30": 1490.91,
+   "med30": 1486.78,
    "med7": 1495.04,
    "min30": 1445.45,
    "min30_passe": 1445.45,
-   "min7": 1495.04,
-   "pct7": 50.0,
-   "score": 32,
+   "min7": 1445.45,
+   "pct7": 7.1,
+   "score": 52,
    "score_detail": {
     "cible": 0,
-    "mediane": 50,
-    "minimum": 66,
-    "percentile": 50
+    "mediane": 67,
+    "minimum": 100,
+    "percentile": 93
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
-   "verdict": "pas intéressant",
+   "var_derniere": -49.59,
+   "var_veille": -49.59,
+   "verdict": "prix correct",
    "volatilite_pct": 1.9
   },
   "ram": {
@@ -908,17 +908,17 @@
   },
   "general": {
    "complet": false,
-   "htva": 3927.39,
-   "tvac": 4752.14
+   "htva": 3877.8,
+   "tvac": 4692.14
   },
   "pc": {
    "anciens": [],
    "complet": false,
-   "htva": 3221.85,
+   "htva": 3172.26,
    "manquants": [
     "Watercooling 360TL + 2 packs de 3 ventilateurs inversés"
    ],
-   "tvac": 3898.44,
+   "tvac": 3838.43,
    "veille": 3588.7,
    "verifie": false
   }
@@ -964,17 +964,17 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4372.68,
-   "tvac": 5290.94
+   "htva": 4323.09,
+   "tvac": 5230.94
   },
   "pc": {
    "anciens": [
     "Watercooling 360TL + 2 packs de 3 ventilateurs inversés"
    ],
    "complet": true,
-   "htva": 3667.14,
+   "htva": 3617.55,
    "manquants": [],
-   "tvac": 4437.24,
+   "tvac": 4377.24,
    "verifie": false
   }
  }
