@@ -18,14 +18,14 @@
    ]
   }
  ],
- "maj": "2026-12-01T07:41:23+00:00",
+ "maj": "2026-12-01T08:11:27+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -46,11 +46,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 90.75,
    "dernier_prix_ok": 90.75,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -71,11 +71,11 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -97,11 +97,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -122,11 +122,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -147,11 +147,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -222,11 +222,11 @@
    "vendeur": null
   },
   "cm": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 245.38,
    "dernier_prix_ok": 245.38,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -247,22 +247,22 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "cpu": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
-   "dernier_prix_connu": 313.22,
-   "dernier_prix_ok": 313.22,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
+   "dernier_prix_connu": 329.75,
+   "dernier_prix_ok": 329.75,
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
-   "htva": 313.22,
+   "htva": 329.75,
    "image": "https://fr.alternate.be/p/600x600/5/0/AMD_Ryzen_7_9800X3D__4_7_GHz__5_2_GHz_Turbo_Boost__socket_AM5_processeur@@100093605.jpg",
    "marchand": "Alternate (BE)",
    "methode": "JSON-LD",
    "mpn": "100-100001084WOF",
    "nom": "Ryzen 7 9800X3D, 4,7 GHz (5,2 GHz Turbo Boost) socket AM5 processeur",
    "note": "référence fabricant vérifiée",
-   "prix": 379.0,
+   "prix": 399.0,
    "produit": "cpu",
    "statut": "ok",
    "test": false,
@@ -322,11 +322,11 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 1495.04,
    "dernier_prix_ok": 1495.04,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -347,11 +347,11 @@
    "vendeur": null
   },
   "ram": {
-   "date_prix_connu": "2026-12-01T07:41:23+00:00",
-   "dernier_ok": "2026-12-01T07:41:23+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-01T07:41:23+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -397,11 +397,11 @@
    "vendeur": "Alternate België bv"
   },
   "ssd": {
-   "date_prix_connu": "2026-12-01T07:11:17+00:00",
-   "dernier_ok": "2026-12-01T07:11:17+00:00",
+   "date_prix_connu": "2026-12-01T08:11:27+00:00",
+   "dernier_ok": "2026-12-01T08:11:27+00:00",
    "dernier_prix_connu": 304.96,
    "dernier_prix_ok": 304.96,
-   "derniere_verif": "2026-12-01T07:11:17+00:00",
+   "derniere_verif": "2026-12-01T08:11:27+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -681,8 +681,8 @@
    "volatilite_pct": 0.9
   },
   "cpu": {
-   "ecart_eur": 13.22,
-   "ecart_pct": 4.4,
+   "ecart_eur": 29.75,
+   "ecart_pct": 9.9,
    "historique_jours": 20,
    "historique_suffisant": true,
    "max7": 313.22,
@@ -691,18 +691,18 @@
    "min30": 313.22,
    "min30_passe": 313.22,
    "min7": 313.22,
-   "pct7": 50.0,
-   "score": 49,
+   "pct7": 100.0,
+   "score": 12,
    "score_detail": {
-    "cible": 28,
-    "mediane": 50,
-    "minimum": 100,
-    "percentile": 50
+    "cible": 0,
+    "mediane": 24,
+    "minimum": 47,
+    "percentile": 0
    },
-   "sous_plafond": true,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
-   "verdict": "prix correct",
+   "sous_plafond": false,
+   "var_derniere": 16.53,
+   "var_veille": 16.53,
+   "verdict": "pas intéressant",
    "volatilite_pct": 1.1
   },
   "ecran": {
@@ -908,17 +908,17 @@
   },
   "general": {
    "complet": false,
-   "htva": 3910.86,
-   "tvac": 4732.14
+   "htva": 3927.39,
+   "tvac": 4752.14
   },
   "pc": {
    "anciens": [],
    "complet": false,
-   "htva": 3205.32,
+   "htva": 3221.85,
    "manquants": [
     "Watercooling 360TL + 2 packs de 3 ventilateurs inversés"
    ],
-   "tvac": 3878.44,
+   "tvac": 3898.44,
    "veille": 3588.7,
    "verifie": false
   }
@@ -964,17 +964,17 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4356.15,
-   "tvac": 5270.94
+   "htva": 4372.68,
+   "tvac": 5290.94
   },
   "pc": {
    "anciens": [
     "Watercooling 360TL + 2 packs de 3 ventilateurs inversés"
    ],
    "complet": true,
-   "htva": 3650.61,
+   "htva": 3667.14,
    "manquants": [],
-   "tvac": 4417.24,
+   "tvac": 4437.24,
    "verifie": false
   }
  }
