@@ -18,14 +18,14 @@
    ]
   }
  ],
- "maj": "2026-12-02T07:41:21+00:00",
+ "maj": "2026-12-02T08:11:17+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -46,11 +46,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 90.75,
    "dernier_prix_ok": 90.75,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -71,11 +71,11 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -97,11 +97,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -122,11 +122,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -147,11 +147,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -226,32 +226,32 @@
    "dernier_ok": "2026-12-02T07:41:21+00:00",
    "dernier_prix_connu": 245.38,
    "dernier_prix_ok": 245.38,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
-   "dispo": "InStock",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
+   "dispo": null,
    "ean": null,
-   "fraicheur": "vérifié",
+   "fraicheur": "ancien",
    "htva": 245.38,
    "image": "https://www.alternate.de/p/600x600/7/5/GIGABYTE_B850_AORUS_STEALTH__Mainboard@@100175457.jpg",
    "marchand": "Alternate (DE)",
-   "methode": "JSON-LD",
-   "mpn": "B850 AORUS STEALTH",
-   "nom": "B850 AORUS STEALTH, Mainboard",
-   "note": "nom conforme (identifiant absent de la page)",
-   "prix": 292.0,
+   "methode": null,
+   "mpn": null,
+   "nom": null,
+   "note": "site injoignable (SSLError)",
+   "prix": null,
    "produit": "cm",
-   "statut": "ok",
+   "statut": "erreur",
    "test": false,
    "tva": 0.19,
    "tva_supposee": false,
    "url": "https://www.alternate.de/GIGABYTE/B850-AORUS-STEALTH-Mainboard/html/product/100175457",
-   "vendeur": "ALTERNATE GmbH"
+   "vendeur": null
   },
   "cpu": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 329.75,
    "dernier_prix_ok": 329.75,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -322,11 +322,11 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 1445.45,
    "dernier_prix_ok": 1445.45,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -347,11 +347,11 @@
    "vendeur": null
   },
   "ram": {
-   "date_prix_connu": "2026-12-02T07:41:21+00:00",
-   "dernier_ok": "2026-12-02T07:41:21+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-02T07:41:21+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -397,11 +397,11 @@
    "vendeur": "Alternate België bv"
   },
   "ssd": {
-   "date_prix_connu": "2026-12-02T07:11:15+00:00",
-   "dernier_ok": "2026-12-02T07:11:15+00:00",
+   "date_prix_connu": "2026-12-02T08:11:17+00:00",
+   "dernier_ok": "2026-12-02T08:11:17+00:00",
    "dernier_prix_connu": 304.96,
    "dernier_prix_ok": 304.96,
-   "derniere_verif": "2026-12-02T07:11:15+00:00",
+   "derniere_verif": "2026-12-02T08:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -912,7 +912,9 @@
    "tvac": 4683.14
   },
   "pc": {
-   "anciens": [],
+   "anciens": [
+    "Gigabyte B850 AORUS STEALTH"
+   ],
    "complet": false,
    "htva": 3172.26,
    "manquants": [
@@ -969,6 +971,7 @@
   },
   "pc": {
    "anciens": [
+    "Gigabyte B850 AORUS STEALTH",
     "Watercooling 360TL + 2 packs de 3 ventilateurs inversés"
    ],
    "complet": true,
