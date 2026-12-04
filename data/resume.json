@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-04T14:11:17+00:00",
+ "maj": "2026-12-04T14:41:13+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,29 +155,29 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-04T13:11:15+00:00",
-   "dernier_ok": "2026-12-04T13:11:15+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
-   "dispo": null,
-   "ean": null,
-   "fraicheur": "ancien",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
+   "dispo": "InStock",
+   "ean": "0814256015639",
+   "fraicheur": "vérifié",
    "htva": 9.01,
    "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/39/LD0006213922.jpg",
    "marchand": "LDLC (BE)",
-   "methode": null,
-   "mpn": null,
-   "nom": null,
-   "note": "site injoignable (ConnectionError)",
-   "prix": null,
+   "methode": "JSON-LD",
+   "mpn": "TR-AM5SF-BK",
+   "nom": "Thermalright AM5 Secure Frame Black",
+   "note": "nom conforme",
+   "prix": 10.9,
    "produit": "cadre",
-   "statut": "erreur",
+   "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
    "url": "https://www.ldlc.com/fr-be/fiche/PB00581807.html",
-   "vendeur": null
+   "vendeur": "LDLC"
   },
   "casque": {
    "date_prix_connu": "2026-12-04T13:11:15+00:00",
@@ -230,22 +230,22 @@
    "vendeur": null
   },
   "cm": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
-   "dernier_prix_connu": 245.38,
-   "dernier_prix_ok": 245.38,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
+   "dernier_prix_connu": 246.22,
+   "dernier_prix_ok": 246.22,
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
-   "htva": 245.38,
+   "htva": 246.22,
    "image": "https://www.alternate.de/p/600x600/7/5/GIGABYTE_B850_AORUS_STEALTH__Mainboard@@100175457.jpg",
    "marchand": "Alternate (DE)",
    "methode": "JSON-LD",
    "mpn": "B850 AORUS STEALTH",
    "nom": "B850 AORUS STEALTH, Mainboard",
    "note": "nom conforme (identifiant absent de la page)",
-   "prix": 292.0,
+   "prix": 293.0,
    "produit": "cm",
    "statut": "ok",
    "test": false,
@@ -255,11 +255,11 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "cpu": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 329.75,
    "dernier_prix_ok": 329.75,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -330,36 +330,36 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
-   "dernier_prix_connu": 1486.78,
-   "dernier_prix_ok": 1486.78,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
+   "dernier_prix_connu": 1553.68,
+   "dernier_prix_ok": 1553.68,
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
-   "ean": null,
+   "ean": "4719331355678",
    "fraicheur": "vérifié",
-   "htva": 1486.78,
-   "image": "https://image.coolblue.nl/500x500/products/2149549",
-   "marchand": "Coolblue (BE)",
+   "htva": 1553.68,
+   "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/17/LD0006211753.jpg",
+   "marchand": "LDLC (BE)",
    "methode": "JSON-LD",
-   "mpn": null,
-   "nom": "ASUS TUF Gaming GeForce RTX 5070 Ti OC 16 Go",
-   "note": "nom conforme (identifiant absent de la page)",
-   "prix": 1799.0,
+   "mpn": "GV-N507TAORUS M-16GD",
+   "nom": "Gigabyte AORUS GeForce RTX 5070 Ti MASTER 16G ",
+   "note": "EAN vérifié",
+   "prix": 1879.95,
    "produit": "gpu",
    "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
-   "url": "https://www.coolblue.be/fr/produit/959846/asus-tuf-gaming-geforce-rtx-5070-ti-oc-16-go.html",
-   "vendeur": null
+   "url": "https://www.ldlc.com/fr-be/fiche/PB00666537.html",
+   "vendeur": "LDLC"
   },
   "ram": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -456,11 +456,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -481,11 +481,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-04T14:11:17+00:00",
-   "dernier_ok": "2026-12-04T14:11:17+00:00",
+   "date_prix_connu": "2026-12-04T14:41:13+00:00",
+   "dernier_ok": "2026-12-04T14:41:13+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-04T14:11:17+00:00",
+   "derniere_verif": "2026-12-04T14:41:13+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -712,8 +712,8 @@
    "volatilite_pct": 0.0
   },
   "cm": {
-   "ecart_eur": 65.38,
-   "ecart_pct": 36.3,
+   "ecart_eur": 66.22,
+   "ecart_pct": 36.8,
    "historique_jours": 23,
    "historique_suffisant": true,
    "max7": 245.38,
@@ -722,17 +722,17 @@
    "min30": 239.5,
    "min30_passe": 239.5,
    "min7": 245.38,
-   "pct7": 50.0,
-   "score": 34,
+   "pct7": 100.0,
+   "score": 20,
    "score_detail": {
     "cible": 0,
-    "mediane": 50,
-    "minimum": 75,
-    "percentile": 50
+    "mediane": 48,
+    "minimum": 72,
+    "percentile": 0
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
+   "var_derniere": 0.84,
+   "var_veille": 0.84,
    "verdict": "pas intéressant",
    "volatilite_pct": 1.0
   },
@@ -812,8 +812,8 @@
    "volatilite_pct": 0.0
   },
   "gpu": {
-   "ecart_eur": 486.78,
-   "ecart_pct": 48.7,
+   "ecart_eur": 553.68,
+   "ecart_pct": 55.4,
    "historique_jours": 23,
    "historique_suffisant": true,
    "max7": 1495.04,
@@ -822,17 +822,17 @@
    "min30": 1445.45,
    "min30_passe": 1445.45,
    "min7": 1445.45,
-   "pct7": 57.1,
-   "score": 29,
+   "pct7": 100.0,
+   "score": 6,
    "score_detail": {
     "cible": 0,
-    "mediane": 36,
-    "minimum": 71,
-    "percentile": 43
+    "mediane": 13,
+    "minimum": 25,
+    "percentile": 0
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 41.33,
+   "var_derniere": 66.9,
+   "var_veille": 108.23,
    "verdict": "pas intéressant",
    "volatilite_pct": 1.9
   },
@@ -1031,19 +1031,17 @@
   },
   "general": {
    "complet": false,
-   "htva": 4349.7,
-   "tvac": 5263.14
+   "htva": 4417.44,
+   "tvac": 5345.1
   },
   "pc": {
-   "anciens": [
-    "Thermalright AM5 Secure Frame noir"
-   ],
+   "anciens": [],
    "complet": true,
-   "htva": 3646.56,
+   "htva": 3714.3,
    "manquants": [],
-   "tvac": 4412.34,
+   "tvac": 4494.3,
    "veille": 3621.76,
-   "verifie": false
+   "verifie": true
   }
  },
  "totaux_tous_articles": {
@@ -1087,18 +1085,16 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4349.7,
-   "tvac": 5263.14
+   "htva": 4417.44,
+   "tvac": 5345.1
   },
   "pc": {
-   "anciens": [
-    "Thermalright AM5 Secure Frame noir"
-   ],
+   "anciens": [],
    "complet": true,
-   "htva": 3646.56,
+   "htva": 3714.3,
    "manquants": [],
-   "tvac": 4412.34,
-   "verifie": false
+   "tvac": 4494.3,
+   "verifie": true
   }
  }
 }
