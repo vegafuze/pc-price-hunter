@@ -2,18 +2,18 @@
 
 ![Récapitulatif](recap.png)
 
-**Dernière actualisation réussie : 04/12 12:41** (heure belge) · dernière exécution : 04/12 12:41
+**Dernière actualisation réussie : 04/12 13:11** (heure belge) · dernière exécution : 04/12 13:11
 
 | | HTVA | TVAC (21 %) |
 |---|---|---|
-| **PC** | **3 621,76 €** | 4 382,33 € |
-| Écart au budget 2 400 € / 2 500 € | 1 221,76 € / 1 121,76 € | |
+| **PC** | **3 605,23 €** | 4 362,33 € |
+| Écart au budget 2 400 € / 2 500 € | 1 205,23 € / 1 105,23 € | |
 | Accessoires ⚠️ incomplet | 694,88 € | 840,80 € |
-| Total général | 4 316,64 € | 5 223,13 € |
-| **PC – tous articles** (ruptures comprises) | **3 621,76 €** | 4 382,33 € |
+| Total général | 4 300,11 € | 5 203,13 € |
+| **PC – tous articles** (ruptures comprises) | **3 605,23 €** | 4 362,33 € |
 | Accessoires – tous articles | 694,88 € | 840,80 € |
-| Total général – tous articles | 4 316,64 € | 5 223,13 € |
-| Variation PC depuis hier | 0 € | |
+| Total général – tous articles | 4 300,11 € | 5 203,13 € |
+| Variation PC depuis hier | -16,53 € | |
 
 _Totaux hors frais de livraison. Les premières lignes ne comptent que les offres en stock ; « tous articles » ajoute le dernier prix connu des articles en rupture, à titre indicatif (les alertes budget ne se basent que sur des offres disponibles)._
 _Sans offre disponible actuellement : Support écran BONTEC (VESA 75/100), Câble spiralé Newskill USB-C noir._
@@ -23,19 +23,19 @@ _Sans aucun prix connu (non compris même dans « tous articles ») : Support é
 
 | Composant | Meilleur prix HTVA | Cible / plafond | Écart | Score | Où | Fraîcheur |
 |---|---|---|---|---|---|---|
-| 🔴 AMD Ryzen 7 9800X3D | **329,75 €** | 300 € / 320 € | 29,75 € (+9,9 %) | 17 | [Alternate (BE)](https://fr.alternate.be/AMD/Ryzen-7-9800X3D-4-7-GHz-5-2-GHz-Turbo-Boost-socket-AM5-processeur/html/product/100093605) | vérifié 04/12 12:41 |
-| 🔴 RTX 5070 Ti : Gigabyte AORUS MASTER ou ASUS TUF OC | **1 445,45 €** | 1 000 € / 1 100 € | 445,45 € (+44,5 %) | 43 | [Coolblue (BE)](https://www.coolblue.be/fr/produit/959846/asus-tuf-gaming-geforce-rtx-5070-ti-oc-16-go.html) | vérifié 04/12 12:41 |
-| 🔴 Gigabyte B850 AORUS STEALTH | **245,38 €** | 180 € / 220 € | 65,38 € (+36,3 %) | 34 | [Alternate (DE)](https://www.alternate.de/GIGABYTE/B850-AORUS-STEALTH-Mainboard/html/product/100175457) | vérifié 04/12 12:41 |
-| 🔴 RAM DDR5 RGB noire (Kingston FURY RGB ou Corsair Vengeance RGB) | **486,78 €** | 380 € / 400 € | 106,78 € (+28,1 %) | 27 | [Alternate (BE)](https://fr.alternate.be/Corsair/Vengeance-RGB-32-Go-DDR5-6000-2x-16-Go-m%C3%A9moire-vive/html/product/100020860) | vérifié 04/12 12:41 |
-| 🔴 Alimentation 850 W Gold silencieuse (liste) | **94,96 €** | 75 € / 85 € | 19,96 € (+26,6 %) | 9 | [Alternate (BE)](https://fr.alternate.be/be-quiet/Pure-Power-12-alimentation-850-watt/html/product/100095251) | vérifié 04/12 12:41 |
-| 🔴 Lian Li O11 Vision Compact noir | **107,36 €** | 90 € / 95 € | 17,36 € (+19,3 %) | 38 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/O11-Vision-Compact-bo%C3%AEtier-midi-tower/html/product/1931123) | vérifié 04/12 12:41 |
-| 🟡 Lian Li HydroShift II OLED 360TL noir (3 ventilateurs) | **280,17 €** | 280 € / 300 € | 0,17 € (+0,1 %) | 57 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/HydroShift-II-OLED-Curved-360TL-Watercooling/html/product/100195858) | vérifié 04/12 12:41 |
-| 🔴 Lian Li UNI FAN TL FLEX 120 pales inversées, pack de 3 noir | **82,56 €** | 75 € / 80 € | 7,56 € (+10,1 %) | 38 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/UNI-FAN-TL-FLEX-ventilateurs-de-bo%C3%AEtier-RGB/html/product/100201815) | vérifié 04/12 12:41 |
-| 🔴 Lian Li UNI FAN TL FLEX 120 standard, à l'unité noir (réserve, hors total) | **25,61 €** | 22,50 € / 25 € | 3,11 € (+13,8 %) | 38 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/UNI-FAN-TL-FLEX-ventilateur-de-bo%C3%AEtier-RGB/html/product/100201754) | vérifié 04/12 12:41 |
-| 🔴 SSD NVMe 2 To PCIe 4.0+ (liste provisoire) | **304,96 €** | 180 € / 200 € | 124,96 € (+69,4 %) | 17 | [Alternate (BE)](https://fr.alternate.be/Samsung/990-EVO-PLUS-2-To-SSD/html/product/100080170) | vérifié 04/12 12:11 |
-| 🟢 Klos2Reality cache boîtier O11 Vision Compact | **66,12 €** | 80 € / 80 € | -13,88 € (-17,3 %) | 78 | [Klos2Reality](https://klos2reality.com/products/lian-li-o11-vision-grommet-shroud) | vérifié 04/12 12:41 |
-| 🟢 Klos2Reality cache carte mère B850 Stealth | **16,53 €** | 20 € / 20 € | -3,47 € (-17,3 %) | 78 | [Klos2Reality](https://klos2reality.com/products/gigabyte-motherboard-b850-x870-stealth-ice-cover) | vérifié 04/12 12:41 |
-| 🟡 Thermalright AM5 Secure Frame noir | **9,01 €** | 8 € / 10 € | 1,01 € (+12,6 %) | 38 | [LDLC (BE)](https://www.ldlc.com/fr-be/fiche/PB00581807.html) | vérifié 04/12 12:41 |
+| 🔴 AMD Ryzen 7 9800X3D | **329,75 €** | 300 € / 320 € | 29,75 € (+9,9 %) | 17 | [Alternate (BE)](https://fr.alternate.be/AMD/Ryzen-7-9800X3D-4-7-GHz-5-2-GHz-Turbo-Boost-socket-AM5-processeur/html/product/100093605) | vérifié 04/12 13:11 |
+| 🔴 RTX 5070 Ti : Gigabyte AORUS MASTER ou ASUS TUF OC | **1 445,45 €** | 1 000 € / 1 100 € | 445,45 € (+44,5 %) | 43 | [Coolblue (BE)](https://www.coolblue.be/fr/produit/959846/asus-tuf-gaming-geforce-rtx-5070-ti-oc-16-go.html) | vérifié 04/12 13:11 |
+| 🔴 Gigabyte B850 AORUS STEALTH | **245,38 €** | 180 € / 220 € | 65,38 € (+36,3 %) | 34 | [Alternate (DE)](https://www.alternate.de/GIGABYTE/B850-AORUS-STEALTH-Mainboard/html/product/100175457) | vérifié 04/12 13:11 |
+| 🔴 RAM DDR5 RGB noire (Kingston FURY RGB ou Corsair Vengeance RGB) | **486,78 €** | 380 € / 400 € | 106,78 € (+28,1 %) | 27 | [Alternate (BE)](https://fr.alternate.be/Corsair/Vengeance-RGB-32-Go-DDR5-6000-2x-16-Go-m%C3%A9moire-vive/html/product/100020860) | vérifié 04/12 13:11 |
+| 🔴 Alimentation 850 W Gold silencieuse (liste) | **94,96 €** | 75 € / 85 € | 19,96 € (+26,6 %) | 9 | [Alternate (BE)](https://fr.alternate.be/be-quiet/Pure-Power-12-alimentation-850-watt/html/product/100095251) | vérifié 04/12 13:11 |
+| 🔴 Lian Li O11 Vision Compact noir | **107,36 €** | 90 € / 95 € | 17,36 € (+19,3 %) | 38 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/O11-Vision-Compact-bo%C3%AEtier-midi-tower/html/product/1931123) | vérifié 04/12 13:11 |
+| 🟡 Lian Li HydroShift II OLED 360TL noir (3 ventilateurs) | **280,17 €** | 280 € / 300 € | 0,17 € (+0,1 %) | 57 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/HydroShift-II-OLED-Curved-360TL-Watercooling/html/product/100195858) | vérifié 04/12 13:11 |
+| 🔴 Lian Li UNI FAN TL FLEX 120 pales inversées, pack de 3 noir | **82,56 €** | 75 € / 80 € | 7,56 € (+10,1 %) | 38 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/UNI-FAN-TL-FLEX-ventilateurs-de-bo%C3%AEtier-RGB/html/product/100201815) | vérifié 04/12 13:11 |
+| 🔴 Lian Li UNI FAN TL FLEX 120 standard, à l'unité noir (réserve, hors total) | **25,61 €** | 22,50 € / 25 € | 3,11 € (+13,8 %) | 38 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/UNI-FAN-TL-FLEX-ventilateur-de-bo%C3%AEtier-RGB/html/product/100201754) | vérifié 04/12 13:11 |
+| 🔴 SSD NVMe 2 To PCIe 4.0+ (liste provisoire) | **288,43 €** | 180 € / 200 € | 108,43 € (+60,2 %) | 28 | [Alternate (BE)](https://fr.alternate.be/Samsung/990-EVO-PLUS-2-To-SSD/html/product/100080170) | vérifié 04/12 13:11 |
+| 🟢 Klos2Reality cache boîtier O11 Vision Compact | **66,12 €** | 80 € / 80 € | -13,88 € (-17,3 %) | 78 | [Klos2Reality](https://klos2reality.com/products/lian-li-o11-vision-grommet-shroud) | vérifié 04/12 13:11 |
+| 🟢 Klos2Reality cache carte mère B850 Stealth | **16,53 €** | 20 € / 20 € | -3,47 € (-17,3 %) | 78 | [Klos2Reality](https://klos2reality.com/products/gigabyte-motherboard-b850-x870-stealth-ice-cover) | vérifié 04/12 13:11 |
+| 🟡 Thermalright AM5 Secure Frame noir | **9,01 €** | 8 € / 10 € | 1,01 € (+12,6 %) | 38 | [LDLC (BE)](https://www.ldlc.com/fr-be/fiche/PB00581807.html) | vérifié 04/12 13:11 |
 | 🟡 Lian Li Universal Screen 8,8" noir | **70,17 €** | 65 € / 75 € | 5,17 € (+8,0 %) | 42 | [Alternate (BE)](https://fr.alternate.be/Lian-Li/8-8-inch-Universal-Screen/html/product/100151196) | vérifié 04/12 12:11 |
 
 **Watercooling 360TL + 2 packs de 3 ventilateurs inversés** : scénario le moins cher = 360TL (3 ventilateurs standard fournis : 2 à l'arrière, 1 en réserve) + 2 packs de 3 inversés (radiateur + bas) → **445,29 € HTVA** (cible 430 €, plafond 460 €)
@@ -56,7 +56,7 @@ _Sans aucun prix connu (non compris même dans « tous articles ») : Support é
 
 | Marchand | Résultats |
 |---|---|
-| Alternate (BE) | ok : 15, rupture : 3, sans_prix : 1 |
+| Alternate (BE) | ok : 16, rupture : 3, sans_prix : 1 |
 | Alternate (DE) | ok : 1, rupture : 2 |
 | Alternate (FR) | rupture : 1 |
 | Caseking (DE) | rupture : 2 |
