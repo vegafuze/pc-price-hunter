@@ -294,3 +294,9 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-07T02:11:21+00:00,souris,Coolblue (BE),non_conforme,156.0,0.21,128.93,InStock,,Razer Viper V3 Pro Souris Gamer Sans Fil - Counter Strike 2 Edition,https://www.coolblue.be/fr/produit/986888/razer-viper-v3-pro-souris-gamer-sans-fil-counter-strike-2-edition.html,produit non conforme
 2026-12-07T02:41:16+00:00,cache_boitier,Klos2Reality,ok,80.0,0.21,66.12,InStock,,Lian Li O11 Vision Compact Grommet Shroud – Black / BTF - Lian Li 8.8 Screen Shroud Kit - 3 Piece,https://klos2reality.com/products/lian-li-o11-vision-grommet-shroud,nom conforme
 2026-12-07T02:41:16+00:00,cache_cm,Klos2Reality,ok,20.0,0.21,16.53,InStock,,Gigabyte Motherboard B850/X870 Stealth/ Stealth Ice Cover – Black / Full Cover,https://klos2reality.com/products/gigabyte-motherboard-b850-x870-stealth-ice-cover,nom conforme
+2026-12-07T03:11:16+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00650664.html,site injoignable (ConnectionError)
+2026-12-07T03:11:16+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,site injoignable (ConnectionError)
+2026-12-07T03:11:16+00:00,gpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00666537.html,site injoignable (ConnectionError)
+2026-12-07T03:11:16+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectionError)
+2026-12-07T03:11:16+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectionError)
+2026-12-07T03:11:16+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectionError)
