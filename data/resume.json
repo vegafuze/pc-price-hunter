@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-07T08:11:16+00:00",
+ "maj": "2026-12-07T08:41:15+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,11 +155,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -207,29 +207,29 @@
   },
   "cm": null,
   "cpu": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
-   "dernier_prix_connu": 337.49,
-   "dernier_prix_ok": 337.49,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
+   "dernier_prix_connu": 338.02,
+   "dernier_prix_ok": 338.02,
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
-   "ean": "0730143315289",
+   "ean": null,
    "fraicheur": "vérifié",
-   "htva": 337.49,
-   "image": "https://www.grosbill.com/media/produits/m/b492e21e-75c6-45f3-b2c8-01f080f1350d.webp?v=1793795925",
-   "marchand": "Grosbill",
+   "htva": 338.02,
+   "image": "https://fr.alternate.be/p/600x600/5/0/AMD_Ryzen_7_9800X3D__4_7_GHz__5_2_GHz_Turbo_Boost__socket_AM5_processeur@@100093605.jpg",
+   "marchand": "Alternate (BE)",
    "methode": "JSON-LD",
    "mpn": "100-100001084WOF",
-   "nom": "AMD Ryzen 7 9800X3D WOF",
-   "note": "EAN vérifié",
-   "prix": 404.99,
+   "nom": "Ryzen 7 9800X3D, 4,7 GHz (5,2 GHz Turbo Boost) socket AM5 processeur",
+   "note": "référence fabricant vérifiée",
+   "prix": 409.0,
    "produit": "cpu",
    "statut": "ok",
    "test": false,
-   "tva": 0.2,
+   "tva": 0.21,
    "tva_supposee": false,
-   "url": "https://www.grosbill.com/amd-ryzen-7-9800x3d-wof-148505",
-   "vendeur": "GrosBill"
+   "url": "https://fr.alternate.be/AMD/Ryzen-7-9800X3D-4-7-GHz-5-2-GHz-Turbo-Boost-socket-AM5-processeur/html/product/100093605",
+   "vendeur": "Alternate België bv"
   },
   "ecran": {
    "date_prix_connu": "2026-12-07T07:11:13+00:00",
@@ -282,11 +282,11 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 1553.68,
    "dernier_prix_ok": 1553.68,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": "4719331355678",
    "fraicheur": "vérifié",
@@ -307,11 +307,11 @@
    "vendeur": "LDLC"
   },
   "ram": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -408,11 +408,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -433,11 +433,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-07T08:11:16+00:00",
-   "dernier_ok": "2026-12-07T08:11:16+00:00",
+   "date_prix_connu": "2026-12-07T08:41:15+00:00",
+   "dernier_ok": "2026-12-07T08:41:15+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-07T08:11:16+00:00",
+   "derniere_verif": "2026-12-07T08:41:15+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -647,8 +647,8 @@
    "historique_suffisant": false
   },
   "cpu": {
-   "ecart_eur": 37.49,
-   "ecart_pct": 12.5,
+   "ecart_eur": 38.02,
+   "ecart_pct": 12.7,
    "historique_jours": 26,
    "historique_suffisant": true,
    "max7": 337.49,
@@ -657,17 +657,17 @@
    "min30": 313.22,
    "min30_passe": 313.22,
    "min7": 313.22,
-   "pct7": 85.7,
-   "score": 15,
+   "pct7": 100.0,
+   "score": 11,
    "score_detail": {
     "cible": 0,
-    "mediane": 38,
-    "minimum": 23,
-    "percentile": 14
+    "mediane": 37,
+    "minimum": 21,
+    "percentile": 0
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
+   "var_derniere": 0.53,
+   "var_veille": 0.53,
    "verdict": "pas intéressant",
    "volatilite_pct": 2.7
   },
@@ -942,17 +942,17 @@
   },
   "general": {
    "complet": false,
-   "htva": 4096.32,
-   "tvac": 4956.55
+   "htva": 4096.85,
+   "tvac": 4957.19
   },
   "pc": {
    "anciens": [],
    "complet": false,
-   "htva": 3475.82,
+   "htva": 3476.35,
    "manquants": [
     "Gigabyte B850 AORUS STEALTH"
    ],
-   "tvac": 4205.74,
+   "tvac": 4206.38,
    "veille": null,
    "verifie": false
   }
@@ -1000,17 +1000,17 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4425.18,
-   "tvac": 5354.47
+   "htva": 4425.71,
+   "tvac": 5355.11
   },
   "pc": {
    "anciens": [
     "Gigabyte B850 AORUS STEALTH"
    ],
    "complet": true,
-   "htva": 3722.04,
+   "htva": 3722.57,
    "manquants": [],
-   "tvac": 4503.67,
+   "tvac": 4504.31,
    "verifie": false
   }
  }
