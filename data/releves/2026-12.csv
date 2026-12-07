@@ -323,3 +323,5 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-07T10:41:16+00:00,cadre,LDLC (BE),ok,10.9,0.21,9.01,InStock,LDLC,Thermalright AM5 Secure Frame Black,https://www.ldlc.com/fr-be/fiche/PB00581807.html,nom conforme
 2026-12-07T11:41:23+00:00,gpu,Grosbill,erreur,,0.2,,,,,https://www.grosbill.com/gigabyte-aorus-geforce-rtx-5070-ti-master-16g-151253,ConnectionError
 2026-12-07T11:41:23+00:00,ram,Alternate (BE),erreur,,0.21,,,,,https://fr.alternate.be/Corsair/Vengeance-RGB-32-Go-DDR5-6000-2x-16-Go-mémoire-vive/html/product/1909371,ConnectionError
+2026-12-07T12:11:20+00:00,gpu,Grosbill,rupture,1779.99,0.2,1483.33,OutOfStock,GrosBill,Gigabyte AORUS GeForce RTX 5070 Ti MASTER 16G,https://www.grosbill.com/gigabyte-aorus-geforce-rtx-5070-ti-master-16g-151253,EAN vérifié
+2026-12-07T12:11:20+00:00,ram,Alternate (BE),ok,599.0,0.21,495.04,InStock,Alternate België bv,Vengeance RGB 32 Go DDR5-6000 (2x 16 Go) mémoire vive,https://fr.alternate.be/Corsair/Vengeance-RGB-32-Go-DDR5-6000-2x-16-Go-m%C3%A9moire-vive/html/product/1909371,nom conforme
