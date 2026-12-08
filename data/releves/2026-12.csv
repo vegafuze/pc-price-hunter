@@ -398,3 +398,9 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-08T08:11:17+00:00,cadre,LDLC (BE),ok,10.9,0.21,9.01,InStock,LDLC,Thermalright AM5 Secure Frame Black,https://www.ldlc.com/fr-be/fiche/PB00581807.html,nom conforme
 2026-12-08T09:11:15+00:00,casque,Coolblue (BE),rupture,101.0,0.21,83.47,OutOfStock,,Razer BlackShark V2 HyperSpeed Noir,https://www.coolblue.be/fr/produit/949887/razer-blackshark-v2-hyperspeed-noir.html,nom conforme
 2026-12-08T09:41:24+00:00,alim,Alternate (BE),ok,119.9,0.21,99.09,InStock,Alternate België bv,MAG A850GL PCIE5 II alimentation modulaire 850 watt,https://fr.alternate.be/MSI/MAG-A850GL-PCIE5-II-alimentation-modulaire-850-watt/html/product/1936591,nom conforme
+2026-12-08T10:11:16+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00650664.html,site injoignable (ConnectionError)
+2026-12-08T10:11:16+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,site injoignable (ConnectionError)
+2026-12-08T10:11:16+00:00,gpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00666537.html,site injoignable (ConnectionError)
+2026-12-08T10:11:16+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectionError)
+2026-12-08T10:11:16+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectionError)
+2026-12-08T10:11:16+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectionError)
