@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-09T15:11:20+00:00",
+ "maj": "2026-12-09T15:41:17+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,11 +155,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -207,11 +207,11 @@
   },
   "cm": null,
   "cpu": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 338.02,
    "dernier_prix_ok": 338.02,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -281,37 +281,13 @@
    "url": "https://fr.alternate.be/Lian-Li/8-8-inch-Universal-Screen/html/product/100151196",
    "vendeur": "Alternate België bv"
   },
-  "gpu": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
-   "dernier_prix_connu": 1553.68,
-   "dernier_prix_ok": 1553.68,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
-   "dispo": "InStock",
-   "ean": "4719331355678",
-   "fraicheur": "vérifié",
-   "htva": 1553.68,
-   "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/17/LD0006211753.jpg",
-   "marchand": "LDLC (BE)",
-   "methode": "JSON-LD",
-   "mpn": "GV-N507TAORUS M-16GD",
-   "nom": "Gigabyte AORUS GeForce RTX 5070 Ti MASTER 16G ",
-   "note": "EAN vérifié",
-   "prix": 1879.95,
-   "produit": "gpu",
-   "statut": "ok",
-   "test": false,
-   "tva": 0.21,
-   "tva_supposee": false,
-   "url": "https://www.ldlc.com/fr-be/fiche/PB00666537.html",
-   "vendeur": "LDLC"
-  },
+  "gpu": null,
   "ram": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -408,11 +384,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -433,11 +409,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-09T15:11:20+00:00",
-   "dernier_ok": "2026-12-09T15:11:20+00:00",
+   "date_prix_connu": "2026-12-09T15:41:17+00:00",
+   "dernier_ok": "2026-12-09T15:41:17+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-09T15:11:20+00:00",
+   "derniere_verif": "2026-12-09T15:41:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -722,29 +698,8 @@
    "volatilite_pct": 0.0
   },
   "gpu": {
-   "ecart_eur": 553.68,
-   "ecart_pct": 55.4,
-   "historique_jours": 28,
-   "historique_suffisant": true,
-   "max7": 1553.68,
-   "med30": 1490.91,
-   "med7": 1553.68,
-   "min30": 1445.45,
-   "min30_passe": 1445.45,
-   "min7": 1445.45,
-   "pct7": 64.3,
-   "score": 23,
-   "score_detail": {
-    "cible": 0,
-    "mediane": 50,
-    "minimum": 25,
-    "percentile": 36
-   },
-   "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
-   "verdict": "pas intéressant",
-   "volatilite_pct": 2.7
+   "historique_jours": 0,
+   "historique_suffisant": false
   },
   "ram": {
    "ecart_eur": 106.78,
@@ -942,17 +897,18 @@
   },
   "general": {
    "complet": false,
-   "htva": 4096.02,
-   "tvac": 4956.18
+   "htva": 2542.34,
+   "tvac": 3076.23
   },
   "pc": {
    "anciens": [],
    "complet": false,
-   "htva": 3476.35,
+   "htva": 1922.67,
    "manquants": [
+    "RTX 5070 Ti : Gigabyte AORUS MASTER ou ASUS TUF OC",
     "Gigabyte B850 AORUS STEALTH"
    ],
-   "tvac": 4206.38,
+   "tvac": 2326.43,
    "veille": null,
    "verifie": false
   }
@@ -1000,17 +956,18 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4425.71,
-   "tvac": 5355.11
+   "htva": 4162.79,
+   "tvac": 5036.98
   },
   "pc": {
    "anciens": [
+    "RTX 5070 Ti : Gigabyte AORUS MASTER ou ASUS TUF OC",
     "Gigabyte B850 AORUS STEALTH"
    ],
    "complet": true,
-   "htva": 3722.57,
+   "htva": 3459.65,
    "manquants": [],
-   "tvac": 4504.31,
+   "tvac": 4186.18,
    "verifie": false
   }
  }
