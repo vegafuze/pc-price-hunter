@@ -480,3 +480,4 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-10T10:41:15+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectionError)
 2026-12-10T10:41:15+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectionError)
 2026-12-10T10:41:15+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectionError)
+2026-12-10T11:11:16+00:00,cm,Alternate (DE),rupture,295.0,0.19,247.9,OutOfStock,ALTERNATE GmbH,"B850 AORUS STEALTH, Mainboard",https://www.alternate.de/GIGABYTE/B850-AORUS-STEALTH-Mainboard/html/product/100175457,nom conforme (identifiant absent de la page)
