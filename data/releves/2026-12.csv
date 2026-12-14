@@ -549,3 +549,4 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-14T09:11:22+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,ConnectTimeout
 2026-12-14T09:11:22+00:00,casque,Coolblue (BE),ok,104.0,0.21,85.95,InStock,,Razer BlackShark V2 HyperSpeed Noir,https://www.coolblue.be/fr/produit/949887/razer-blackshark-v2-hyperspeed-noir.html,nom conforme
 2026-12-14T09:41:17+00:00,cpu,LDLC (BE),ok,469.95,0.21,388.39,InStock,LDLC,AMD Ryzen 7 9800X3D (4.7 GHz / 5.2 GHz),https://www.ldlc.com/fr-be/fiche/PB00664304.html,référence fabricant vérifiée
+2026-12-14T10:11:19+00:00,cpu,Alternate (BE),ok,399.0,0.21,329.75,InStock,Alternate België bv,"Ryzen 7 9800X3D, 4,7 GHz (5,2 GHz Turbo Boost) socket AM5 processeur",https://fr.alternate.be/AMD/Ryzen-7-9800X3D-4-7-GHz-5-2-GHz-Turbo-Boost-socket-AM5-processeur/html/product/100093605,référence fabricant vérifiée
