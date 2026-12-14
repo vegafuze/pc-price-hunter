@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-14T04:41:18+00:00",
+ "maj": "2026-12-14T05:11:12+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,11 +155,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -180,24 +180,24 @@
    "vendeur": "LDLC"
   },
   "casque": {
-   "date_prix_connu": "2026-12-14T01:11:27+00:00",
-   "dernier_ok": "2026-12-14T01:11:27+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 85.12,
    "dernier_prix_ok": 85.12,
-   "derniere_verif": "2026-12-14T03:11:17+00:00",
-   "dispo": null,
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
+   "dispo": "InStock",
    "ean": null,
-   "fraicheur": "ancien",
+   "fraicheur": "vérifié",
    "htva": 85.12,
    "image": "https://image.coolblue.nl/500x500/products/2057325",
    "marchand": "Coolblue (BE)",
-   "methode": null,
+   "methode": "JSON-LD",
    "mpn": null,
-   "nom": null,
-   "note": "robots.txt indisponible (HTTP 202)",
-   "prix": null,
+   "nom": "Razer BlackShark V2 HyperSpeed Noir",
+   "note": "nom conforme",
+   "prix": 103.0,
    "produit": "casque",
-   "statut": "bloque",
+   "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
@@ -205,11 +205,11 @@
    "vendeur": null
   },
   "clavier": {
-   "date_prix_connu": "2026-12-14T03:11:17+00:00",
-   "dernier_ok": "2026-12-14T03:11:17+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-14T03:11:17+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": "3760162054910",
    "fraicheur": "vérifié",
@@ -231,11 +231,11 @@
   },
   "cm": null,
   "cpu": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 338.02,
    "dernier_prix_ok": 338.02,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -256,11 +256,11 @@
    "vendeur": "Alternate België bv"
   },
   "ecran": {
-   "date_prix_connu": "2026-12-14T03:11:17+00:00",
-   "dernier_ok": "2026-12-14T03:11:17+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 392.56,
    "dernier_prix_ok": 392.56,
-   "derniere_verif": "2026-12-14T03:11:17+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -281,11 +281,11 @@
    "vendeur": "Alternate België bv"
   },
   "ecran_lianli": {
-   "date_prix_connu": "2026-12-14T03:11:17+00:00",
-   "dernier_ok": "2026-12-14T03:11:17+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 70.17,
    "dernier_prix_ok": 70.17,
-   "derniere_verif": "2026-12-14T03:11:17+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -306,11 +306,11 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 1445.45,
    "dernier_prix_ok": 1445.45,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": "4719331355678",
    "fraicheur": "vérifié",
@@ -331,11 +331,11 @@
    "vendeur": null
   },
   "ram": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -356,36 +356,36 @@
    "vendeur": "Alternate België bv"
   },
   "souris": {
-   "date_prix_connu": "2026-12-14T03:11:17+00:00",
-   "dernier_ok": "2026-12-14T03:11:17+00:00",
-   "dernier_prix_connu": 115.62,
-   "dernier_prix_ok": 115.62,
-   "derniere_verif": "2026-12-14T03:11:17+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
+   "dernier_prix_connu": 111.57,
+   "dernier_prix_ok": 111.57,
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
-   "htva": 115.62,
-   "image": "https://fr.alternate.be/p/600x600/3/1/Razer_Viper_V3_Pro__Souris_gaming@@100056713.jpg",
-   "marchand": "Alternate (BE)",
+   "htva": 111.57,
+   "image": "https://image.coolblue.nl/500x500/products/2085648",
+   "marchand": "Coolblue (BE)",
    "methode": "JSON-LD",
-   "mpn": "RZ01-05120100-R3G1",
-   "nom": "Viper V3 Pro, Souris gaming",
-   "note": "référence fabricant vérifiée",
-   "prix": 139.9,
+   "mpn": null,
+   "nom": "Razer Viper V3 Pro Souris Gamer Sans Fil Noir",
+   "note": "nom conforme (identifiant absent de la page)",
+   "prix": 135.0,
    "produit": "souris",
    "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
-   "url": "https://fr.alternate.be/Razer/Viper-V3-Pro-Souris-gaming/html/product/100056713",
-   "vendeur": "Alternate België bv"
+   "url": "https://www.coolblue.be/fr/produit/953160/razer-viper-v3-pro-souris-gamer-sans-fil-noir.html",
+   "vendeur": null
   },
   "ssd": {
-   "date_prix_connu": "2026-12-14T04:11:16+00:00",
-   "dernier_ok": "2026-12-14T04:11:16+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 288.43,
    "dernier_prix_ok": 288.43,
-   "derniere_verif": "2026-12-14T04:11:16+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -407,11 +407,11 @@
   },
   "support": null,
   "tapis": {
-   "date_prix_connu": "2026-12-14T03:11:17+00:00",
-   "dernier_ok": "2026-12-14T03:11:17+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 32.98,
    "dernier_prix_ok": 32.98,
-   "derniere_verif": "2026-12-14T03:11:17+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": "6976376280084",
    "fraicheur": "vérifié",
@@ -432,11 +432,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -457,11 +457,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-14T04:41:18+00:00",
-   "dernier_ok": "2026-12-14T04:41:18+00:00",
+   "date_prix_connu": "2026-12-14T05:11:12+00:00",
+   "dernier_ok": "2026-12-14T05:11:12+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-14T04:41:18+00:00",
+   "derniere_verif": "2026-12-14T05:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -842,8 +842,8 @@
    "volatilite_pct": 0.0
   },
   "souris": {
-   "ecart_eur": 40.62,
-   "ecart_pct": 54.2,
+   "ecart_eur": 36.57,
+   "ecart_pct": 48.8,
    "historique_jours": 30,
    "historique_suffisant": true,
    "max7": 111.57,
@@ -852,17 +852,17 @@
    "min30": 109.92,
    "min30_passe": 109.92,
    "min7": 111.57,
-   "pct7": 100.0,
-   "score": 14,
+   "pct7": 50.0,
+   "score": 35,
    "score_detail": {
     "cible": 0,
-    "mediane": 32,
-    "minimum": 48,
-    "percentile": 0
+    "mediane": 50,
+    "minimum": 85,
+    "percentile": 50
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 4.05,
+   "var_derniere": -4.05,
+   "var_veille": 0.0,
    "verdict": "pas intéressant",
    "volatilite_pct": 1.2
   },
@@ -973,23 +973,21 @@
  },
  "totaux": {
   "acc": {
-   "anciens": [
-    "Razer BlackShark V2 HyperSpeed noir"
-   ],
+   "anciens": [],
    "complet": false,
-   "htva": 708.84,
+   "htva": 704.79,
    "manquants": [
     "Support écran BONTEC (VESA 75/100)",
     "Câble spiralé Newskill USB-C noir"
    ],
-   "tvac": 857.7,
+   "tvac": 852.8,
    "veille": null,
    "verifie": false
   },
   "general": {
    "complet": false,
-   "htva": 4076.96,
-   "tvac": 4933.12
+   "htva": 4072.91,
+   "tvac": 4928.22
   },
   "pc": {
    "anciens": [],
@@ -1005,16 +1003,14 @@
  },
  "totaux_tous_articles": {
   "acc": {
-   "anciens": [
-    "Razer BlackShark V2 HyperSpeed noir"
-   ],
+   "anciens": [],
    "complet": false,
-   "htva": 708.84,
+   "htva": 704.79,
    "manquants": [
     "Support écran BONTEC (VESA 75/100)",
     "Câble spiralé Newskill USB-C noir"
    ],
-   "tvac": 857.7,
+   "tvac": 852.8,
    "verifie": false
   },
   "blocs": [
@@ -1046,8 +1042,8 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4324.86,
-   "tvac": 5233.08
+   "htva": 4320.81,
+   "tvac": 5228.18
   },
   "pc": {
    "anciens": [
