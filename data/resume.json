@@ -3,7 +3,7 @@
   {
    "cat": "pc",
    "choisi": {
-    "ancien": true,
+    "ancien": false,
     "cout": 445.29,
     "items": {
      "aio_tl": 1,
@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-14T14:11:16+00:00",
+ "maj": "2026-12-14T14:41:18+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,11 +155,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -231,11 +231,11 @@
   },
   "cm": null,
   "cpu": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 338.02,
    "dernier_prix_ok": 338.02,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -306,11 +306,11 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 1445.45,
    "dernier_prix_ok": 1445.45,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": "4719331355678",
    "fraicheur": "vérifié",
@@ -331,11 +331,11 @@
    "vendeur": null
   },
   "ram": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -432,36 +432,36 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-14T13:41:18+00:00",
-   "dernier_ok": "2026-12-14T13:41:18+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
-   "dispo": null,
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
+   "dispo": "InStock",
    "ean": null,
-   "fraicheur": "ancien",
+   "fraicheur": "vérifié",
    "htva": 82.56,
    "image": "https://fr.alternate.be/p/600x600/5/1/Lian_Li_UNI_FAN_TL_FLEX_Reverse_ventilateurs_de_bo_tier_RGB_@@100201815.jpg",
    "marchand": "Alternate (BE)",
-   "methode": null,
-   "mpn": null,
-   "nom": null,
-   "note": "ConnectionError",
-   "prix": null,
+   "methode": "JSON-LD",
+   "mpn": "G9F.12RTL1F3B.00",
+   "nom": "UNI FAN TL FLEX Reverse ventilateurs de boîtier RGB ",
+   "note": "référence fabricant vérifiée",
+   "prix": 99.9,
    "produit": "ventilo_inv3",
-   "statut": "erreur",
+   "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
-   "url": "https://fr.alternate.be/Lian-Li/UNI-FAN-TL-FLEX-Reverse-ventilateurs-de-boîtier-RGB/html/product/100201815",
-   "vendeur": null
+   "url": "https://fr.alternate.be/Lian-Li/UNI-FAN-TL-FLEX-Reverse-ventilateurs-de-bo%C3%AEtier-RGB/html/product/100201815",
+   "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-14T14:11:16+00:00",
-   "dernier_ok": "2026-12-14T14:11:16+00:00",
+   "date_prix_connu": "2026-12-14T14:41:18+00:00",
+   "dernier_ok": "2026-12-14T14:41:18+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-14T14:11:16+00:00",
+   "derniere_verif": "2026-12-14T14:41:18+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -816,6 +816,31 @@
    "verdict": "pas intéressant",
    "volatilite_pct": 1.4
   },
+  "refroidissement": {
+   "ecart_eur": 15.29,
+   "ecart_pct": 3.6,
+   "historique_jours": 19,
+   "historique_suffisant": true,
+   "max7": 445.29,
+   "med30": 445.29,
+   "med7": 445.29,
+   "min30": 445.29,
+   "min30_passe": 445.29,
+   "min7": 445.29,
+   "pct7": 50.0,
+   "score": 50,
+   "score_detail": {
+    "cible": 32,
+    "mediane": 50,
+    "minimum": 100,
+    "percentile": 50
+   },
+   "sous_plafond": true,
+   "var_derniere": 0.0,
+   "var_veille": 0.0,
+   "verdict": "prix correct",
+   "volatilite_pct": 0.0
+  },
   "souris": {
    "ecart_eur": 36.57,
    "ecart_pct": 48.8,
@@ -965,9 +990,7 @@
    "tvac": 4929.23
   },
   "pc": {
-   "anciens": [
-    "Watercooling 360TL + 2 packs de 3 ventilateurs inversés"
-   ],
+   "anciens": [],
    "complet": false,
    "htva": 3368.12,
    "manquants": [
@@ -994,7 +1017,7 @@
    {
     "cat": "pc",
     "choisi": {
-     "ancien": true,
+     "ancien": false,
      "cout": 445.29,
      "items": {
       "aio_tl": 1,
@@ -1024,8 +1047,7 @@
   },
   "pc": {
    "anciens": [
-    "Gigabyte B850 AORUS STEALTH",
-    "Watercooling 360TL + 2 packs de 3 ventilateurs inversés"
+    "Gigabyte B850 AORUS STEALTH"
    ],
    "complet": true,
    "htva": 3616.02,
