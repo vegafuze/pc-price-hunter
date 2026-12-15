@@ -591,3 +591,9 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-15T04:41:17+00:00,aio_tl,Alternate (BE),non_conforme,279.0,0.21,230.58,InStock,Alternate België bv,"HydroShift II OLED Curved 360 Fanless, Watercooling",https://fr.alternate.be/Lian-Li/HydroShift-II-OLED-Curved-360-Fanless-Watercooling/html/product/100195871,produit non conforme
 2026-12-15T05:11:30+00:00,gpu,Alternate (DE),rupture,1545.0,0.19,1298.32,OutOfStock,ALTERNATE GmbH,"GeForce RTX 5070 Ti AORUS MASTER 16G, Grafikkarte",https://www.alternate.de/GIGABYTE/GeForce-RTX-5070-Ti-AORUS-MASTER-16G-Grafikkarte/html/product/100115006,référence fabricant vérifiée
 2026-12-15T05:41:17+00:00,cm,Alternate (DE),rupture,297.0,0.19,249.58,OutOfStock,ALTERNATE GmbH,"B850 AORUS STEALTH, Mainboard",https://www.alternate.de/GIGABYTE/B850-AORUS-STEALTH-Mainboard/html/product/100175457,nom conforme (identifiant absent de la page)
+2026-12-15T08:41:21+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00650664.html,site injoignable (ConnectTimeout)
+2026-12-15T08:41:21+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,site injoignable (ConnectTimeout)
+2026-12-15T08:41:21+00:00,gpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00666537.html,site injoignable (ConnectTimeout)
+2026-12-15T08:41:21+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectTimeout)
+2026-12-15T08:41:21+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectTimeout)
+2026-12-15T08:41:21+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectTimeout)
