@@ -642,3 +642,4 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-16T23:11:16+00:00,cadre,LDLC (BE),ok,10.9,0.21,9.01,InStock,LDLC,Thermalright AM5 Secure Frame Black,https://www.ldlc.com/fr-be/fiche/PB00581807.html,nom conforme
 2026-12-17T05:12:18+00:00,cpu,Coolblue (BE),non_conforme,5799.0,0.21,4792.56,InStock,,Cobalt - Tier 3 - RTX 5080 - Ryzen 7 9800X3D - 64 Go - 2 To,https://www.coolblue.be/fr/produit/987830/cobalt-tier-3-rtx-5080-ryzen-7-9800x3d-64-go-2-to.html,produit non conforme
 2026-12-17T05:12:18+00:00,souris,Coolblue (BE),non_conforme,87.0,0.21,71.9,OutOfStock,,Razer Viper V3 Pro SE Souris Gamer Sans Fil Noir,https://www.coolblue.be/fr/produit/987219/razer-viper-v3-pro-se-souris-gamer-sans-fil-noir.html,produit non conforme
+2026-12-17T05:41:33+00:00,gpu,Megekko (NL),sans_prix,,0.21,,,,,https://www.megekko.nl/product/1963/297119/Nvidia-Videokaarten/Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart,
