@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-17T16:41:23+00:00",
+ "maj": "2026-12-17T17:11:17+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,11 +155,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -184,20 +184,20 @@
    "dernier_ok": "2026-12-17T15:11:14+00:00",
    "dernier_prix_connu": 87.6,
    "dernier_prix_ok": 87.6,
-   "derniere_verif": "2026-12-17T15:11:14+00:00",
-   "dispo": "InStock",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
+   "dispo": null,
    "ean": null,
-   "fraicheur": "vérifié",
+   "fraicheur": "ancien",
    "htva": 87.6,
    "image": "https://image.coolblue.nl/500x500/products/2057325",
    "marchand": "Coolblue (BE)",
-   "methode": "JSON-LD",
+   "methode": null,
    "mpn": null,
-   "nom": "Razer BlackShark V2 HyperSpeed Noir",
-   "note": "nom conforme",
-   "prix": 106.0,
+   "nom": null,
+   "note": "robots.txt indisponible (HTTP 202)",
+   "prix": null,
    "produit": "casque",
-   "statut": "ok",
+   "statut": "bloque",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
@@ -205,11 +205,11 @@
    "vendeur": null
   },
   "clavier": {
-   "date_prix_connu": "2026-12-17T15:11:14+00:00",
-   "dernier_ok": "2026-12-17T15:11:14+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 57.77,
    "dernier_prix_ok": 57.77,
-   "derniere_verif": "2026-12-17T15:11:14+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": "3760162054910",
    "fraicheur": "vérifié",
@@ -231,36 +231,36 @@
   },
   "cm": null,
   "cpu": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
-   "dernier_prix_connu": 330.58,
-   "dernier_prix_ok": 330.58,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
+   "dernier_prix_connu": 338.02,
+   "dernier_prix_ok": 338.02,
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
-   "htva": 330.58,
-   "image": "https://image.coolblue.nl/500x500/products/2138321",
-   "marchand": "Coolblue (BE)",
+   "htva": 338.02,
+   "image": "https://fr.alternate.be/p/600x600/5/0/AMD_Ryzen_7_9800X3D__4_7_GHz__5_2_GHz_Turbo_Boost__socket_AM5_processeur@@100093605.jpg",
+   "marchand": "Alternate (BE)",
    "methode": "JSON-LD",
-   "mpn": null,
-   "nom": "AMD Ryzen 7 9800X3D",
-   "note": "nom conforme (identifiant absent de la page)",
-   "prix": 400.0,
+   "mpn": "100-100001084WOF",
+   "nom": "Ryzen 7 9800X3D, 4,7 GHz (5,2 GHz Turbo Boost) socket AM5 processeur",
+   "note": "référence fabricant vérifiée",
+   "prix": 409.0,
    "produit": "cpu",
    "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
-   "url": "https://www.coolblue.be/fr/produit/957550/amd-ryzen-7-9800x3d.html",
-   "vendeur": null
+   "url": "https://fr.alternate.be/AMD/Ryzen-7-9800X3D-4-7-GHz-5-2-GHz-Turbo-Boost-socket-AM5-processeur/html/product/100093605",
+   "vendeur": "Alternate België bv"
   },
   "ecran": {
-   "date_prix_connu": "2026-12-17T15:11:14+00:00",
-   "dernier_ok": "2026-12-17T15:11:14+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 392.56,
    "dernier_prix_ok": 392.56,
-   "derniere_verif": "2026-12-17T15:11:14+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -281,11 +281,11 @@
    "vendeur": "Alternate België bv"
   },
   "ecran_lianli": {
-   "date_prix_connu": "2026-12-17T15:11:14+00:00",
-   "dernier_ok": "2026-12-17T15:11:14+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 70.17,
    "dernier_prix_ok": 70.17,
-   "derniere_verif": "2026-12-17T15:11:14+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -306,36 +306,36 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
-   "dernier_prix_connu": 1486.78,
-   "dernier_prix_ok": 1486.78,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
+   "dernier_prix_connu": 1553.68,
+   "dernier_prix_ok": 1553.68,
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": "4719331355678",
    "fraicheur": "vérifié",
-   "htva": 1486.78,
-   "image": "https://www.megekko.nl/productimg/297119/nw/1_Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart.jpg",
-   "marchand": "Megekko (NL)",
+   "htva": 1553.68,
+   "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/17/LD0006211753.jpg",
+   "marchand": "LDLC (BE)",
    "methode": "JSON-LD",
    "mpn": "GV-N507TAORUS M-16GD",
-   "nom": "Gigabyte GeForce RTX 5070 TI AORUS MASTER 16G Videokaart",
+   "nom": "Gigabyte AORUS GeForce RTX 5070 Ti MASTER 16G ",
    "note": "EAN vérifié",
-   "prix": 1799.0,
+   "prix": 1879.95,
    "produit": "gpu",
    "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
-   "url": "https://www.megekko.nl/product/1963/297119/Nvidia-Videokaarten/Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart",
-   "vendeur": null
+   "url": "https://www.ldlc.com/fr-be/fiche/PB00666537.html",
+   "vendeur": "LDLC"
   },
   "ram": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -356,36 +356,36 @@
    "vendeur": "Alternate België bv"
   },
   "souris": {
-   "date_prix_connu": "2026-12-17T15:11:14+00:00",
-   "dernier_ok": "2026-12-17T15:11:14+00:00",
-   "dernier_prix_connu": 112.4,
-   "dernier_prix_ok": 112.4,
-   "derniere_verif": "2026-12-17T15:11:14+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
+   "dernier_prix_connu": 115.62,
+   "dernier_prix_ok": 115.62,
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
-   "htva": 112.4,
-   "image": "https://image.coolblue.nl/500x500/products/2085648",
-   "marchand": "Coolblue (BE)",
+   "htva": 115.62,
+   "image": "https://fr.alternate.be/p/600x600/3/1/Razer_Viper_V3_Pro__Souris_gaming@@100056713.jpg",
+   "marchand": "Alternate (BE)",
    "methode": "JSON-LD",
-   "mpn": null,
-   "nom": "Razer Viper V3 Pro Souris Gamer Sans Fil Noir",
-   "note": "nom conforme (identifiant absent de la page)",
-   "prix": 136.0,
+   "mpn": "RZ01-05120100-R3G1",
+   "nom": "Viper V3 Pro, Souris gaming",
+   "note": "référence fabricant vérifiée",
+   "prix": 139.9,
    "produit": "souris",
    "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
-   "url": "https://www.coolblue.be/fr/produit/953160/razer-viper-v3-pro-souris-gamer-sans-fil-noir.html",
-   "vendeur": null
+   "url": "https://fr.alternate.be/Razer/Viper-V3-Pro-Souris-gaming/html/product/100056713",
+   "vendeur": "Alternate België bv"
   },
   "ssd": {
-   "date_prix_connu": "2026-12-17T16:11:12+00:00",
-   "dernier_ok": "2026-12-17T16:11:12+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 288.43,
    "dernier_prix_ok": 288.43,
-   "derniere_verif": "2026-12-17T16:11:12+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -407,11 +407,11 @@
   },
   "support": null,
   "tapis": {
-   "date_prix_connu": "2026-12-17T15:11:14+00:00",
-   "dernier_ok": "2026-12-17T15:11:14+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 32.98,
    "dernier_prix_ok": 32.98,
-   "derniere_verif": "2026-12-17T15:11:14+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": "6976376280084",
    "fraicheur": "vérifié",
@@ -432,11 +432,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -457,11 +457,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-17T16:41:23+00:00",
-   "dernier_ok": "2026-12-17T16:41:23+00:00",
+   "date_prix_connu": "2026-12-17T17:11:17+00:00",
+   "dernier_ok": "2026-12-17T17:11:17+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-17T16:41:23+00:00",
+   "derniere_verif": "2026-12-17T17:11:17+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -692,8 +692,8 @@
    "historique_suffisant": false
   },
   "cpu": {
-   "ecart_eur": 30.58,
-   "ecart_pct": 10.2,
+   "ecart_eur": 38.02,
+   "ecart_pct": 12.7,
    "historique_jours": 30,
    "historique_suffisant": true,
    "max7": 338.02,
@@ -702,17 +702,17 @@
    "min30": 313.22,
    "min30_passe": 313.22,
    "min7": 329.75,
-   "pct7": 35.7,
-   "score": 33,
+   "pct7": 78.6,
+   "score": 16,
    "score_detail": {
     "cible": 0,
-    "mediane": 50,
-    "minimum": 45,
-    "percentile": 64
+    "mediane": 39,
+    "minimum": 21,
+    "percentile": 21
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
+   "var_derniere": 7.44,
+   "var_veille": 7.44,
    "verdict": "pas intéressant",
    "volatilite_pct": 3.3
   },
@@ -767,8 +767,8 @@
    "volatilite_pct": 0.0
   },
   "gpu": {
-   "ecart_eur": 486.78,
-   "ecart_pct": 48.7,
+   "ecart_eur": 553.68,
+   "ecart_pct": 55.4,
    "historique_jours": 29,
    "historique_suffisant": true,
    "max7": 1486.78,
@@ -777,17 +777,17 @@
    "min30": 1445.45,
    "min30_passe": 1445.45,
    "min7": 1445.45,
-   "pct7": 85.7,
-   "score": 21,
+   "pct7": 100.0,
+   "score": 6,
    "score_detail": {
     "cible": 0,
-    "mediane": 36,
-    "minimum": 71,
-    "percentile": 14
+    "mediane": 13,
+    "minimum": 25,
+    "percentile": 0
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
+   "var_derniere": 66.9,
+   "var_veille": 66.9,
    "verdict": "pas intéressant",
    "volatilite_pct": 2.7
   },
@@ -842,8 +842,8 @@
    "volatilite_pct": 0.0
   },
   "souris": {
-   "ecart_eur": 37.4,
-   "ecart_pct": 49.9,
+   "ecart_eur": 40.62,
+   "ecart_pct": 54.2,
    "historique_jours": 30,
    "historique_suffisant": true,
    "max7": 112.4,
@@ -852,17 +852,17 @@
    "min30": 109.92,
    "min30_passe": 109.92,
    "min7": 111.57,
-   "pct7": 92.9,
-   "score": 23,
+   "pct7": 100.0,
+   "score": 14,
    "score_detail": {
     "cible": 0,
-    "mediane": 46,
-    "minimum": 77,
-    "percentile": 7
+    "mediane": 32,
+    "minimum": 48,
+    "percentile": 0
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 0.83,
+   "var_derniere": 3.22,
+   "var_veille": 4.05,
    "verdict": "pas intéressant",
    "volatilite_pct": 1.2
   },
@@ -973,44 +973,48 @@
  },
  "totaux": {
   "acc": {
-   "anciens": [],
+   "anciens": [
+    "Razer BlackShark V2 HyperSpeed noir"
+   ],
    "complet": false,
-   "htva": 683.31,
+   "htva": 686.53,
    "manquants": [
     "Support écran BONTEC (VESA 75/100)",
     "Câble spiralé Newskill USB-C noir"
    ],
-   "tvac": 826.81,
+   "tvac": 830.7,
    "veille": null,
    "verifie": false
   },
   "general": {
    "complet": false,
-   "htva": 4085.32,
-   "tvac": 4943.24
+   "htva": 4162.88,
+   "tvac": 5037.08
   },
   "pc": {
    "anciens": [],
    "complet": false,
-   "htva": 3402.01,
+   "htva": 3476.35,
    "manquants": [
     "Gigabyte B850 AORUS STEALTH"
    ],
-   "tvac": 4116.43,
+   "tvac": 4206.38,
    "veille": null,
    "verifie": false
   }
  },
  "totaux_tous_articles": {
   "acc": {
-   "anciens": [],
+   "anciens": [
+    "Razer BlackShark V2 HyperSpeed noir"
+   ],
    "complet": false,
-   "htva": 683.31,
+   "htva": 686.53,
    "manquants": [
     "Support écran BONTEC (VESA 75/100)",
     "Câble spiralé Newskill USB-C noir"
    ],
-   "tvac": 826.81,
+   "tvac": 830.7,
    "verifie": false
   },
   "blocs": [
@@ -1042,17 +1046,17 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4334.9,
-   "tvac": 5245.23
+   "htva": 4412.46,
+   "tvac": 5339.08
   },
   "pc": {
    "anciens": [
     "Gigabyte B850 AORUS STEALTH"
    ],
    "complet": true,
-   "htva": 3651.59,
+   "htva": 3725.93,
    "manquants": [],
-   "tvac": 4418.42,
+   "tvac": 4508.38,
    "verifie": false
   }
  }
