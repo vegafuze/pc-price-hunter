@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-18T12:41:20+00:00",
+ "maj": "2026-12-18T13:11:21+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,11 +155,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -180,11 +180,11 @@
    "vendeur": "LDLC"
   },
   "casque": {
-   "date_prix_connu": "2026-12-18T11:11:30+00:00",
-   "dernier_ok": "2026-12-18T11:11:30+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 88.43,
    "dernier_prix_ok": 88.43,
-   "derniere_verif": "2026-12-18T11:11:30+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -204,38 +204,14 @@
    "url": "https://www.coolblue.be/fr/produit/949887/razer-blackshark-v2-hyperspeed-noir.html",
    "vendeur": null
   },
-  "clavier": {
-   "date_prix_connu": "2026-12-18T11:11:30+00:00",
-   "dernier_ok": "2026-12-18T11:11:30+00:00",
-   "dernier_prix_connu": 57.77,
-   "dernier_prix_ok": 57.77,
-   "derniere_verif": "2026-12-18T11:11:30+00:00",
-   "dispo": "InStock",
-   "ean": "3760162054910",
-   "fraicheur": "vérifié",
-   "htva": 57.77,
-   "image": "https://cdn.shopify.com/s/files/1/0663/8456/0292/files/KEYZ-ELITE-300-HE-B-1.webp?v=1785924943",
-   "marchand": "Maxesport",
-   "methode": "Shopify JSON",
-   "mpn": null,
-   "nom": "The G-Lab Keyz Elite 300 HE ISO FR Noir",
-   "note": "nom conforme",
-   "prix": 69.9,
-   "produit": "clavier",
-   "statut": "ok",
-   "test": false,
-   "tva": 0.21,
-   "tva_supposee": true,
-   "url": "https://maxesport.gg/fr/products/the-g-lab-keyz-elite-300-he-iso-fr-noir",
-   "vendeur": null
-  },
+  "clavier": null,
   "cm": null,
   "cpu": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 330.58,
    "dernier_prix_ok": 330.58,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -256,11 +232,11 @@
    "vendeur": null
   },
   "ecran": {
-   "date_prix_connu": "2026-12-18T11:11:30+00:00",
-   "dernier_ok": "2026-12-18T11:11:30+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 392.56,
    "dernier_prix_ok": 392.56,
-   "derniere_verif": "2026-12-18T11:11:30+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -281,11 +257,11 @@
    "vendeur": "Alternate België bv"
   },
   "ecran_lianli": {
-   "date_prix_connu": "2026-12-18T11:11:30+00:00",
-   "dernier_ok": "2026-12-18T11:11:30+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 70.17,
    "dernier_prix_ok": 70.17,
-   "derniere_verif": "2026-12-18T11:11:30+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -306,36 +282,36 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
-   "dernier_prix_connu": 1553.68,
-   "dernier_prix_ok": 1553.68,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
+   "dernier_prix_connu": 1486.78,
+   "dernier_prix_ok": 1486.78,
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": "4719331355678",
    "fraicheur": "vérifié",
-   "htva": 1553.68,
-   "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/17/LD0006211753.jpg",
-   "marchand": "LDLC (BE)",
+   "htva": 1486.78,
+   "image": "https://www.megekko.nl/productimg/297119/nw/1_Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart.jpg",
+   "marchand": "Megekko (NL)",
    "methode": "JSON-LD",
    "mpn": "GV-N507TAORUS M-16GD",
-   "nom": "Gigabyte AORUS GeForce RTX 5070 Ti MASTER 16G ",
+   "nom": "Gigabyte GeForce RTX 5070 TI AORUS MASTER 16G Videokaart",
    "note": "EAN vérifié",
-   "prix": 1879.95,
+   "prix": 1799.0,
    "produit": "gpu",
    "statut": "ok",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
-   "url": "https://www.ldlc.com/fr-be/fiche/PB00666537.html",
-   "vendeur": "LDLC"
+   "url": "https://www.megekko.nl/product/1963/297119/Nvidia-Videokaarten/Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart",
+   "vendeur": null
   },
   "ram": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 486.78,
    "dernier_prix_ok": 486.78,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -356,11 +332,11 @@
    "vendeur": "Alternate België bv"
   },
   "souris": {
-   "date_prix_connu": "2026-12-18T11:11:30+00:00",
-   "dernier_ok": "2026-12-18T11:11:30+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 112.4,
    "dernier_prix_ok": 112.4,
-   "derniere_verif": "2026-12-18T11:11:30+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -381,11 +357,11 @@
    "vendeur": null
   },
   "ssd": {
-   "date_prix_connu": "2026-12-18T12:11:18+00:00",
-   "dernier_ok": "2026-12-18T12:11:18+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 288.43,
    "dernier_prix_ok": 288.43,
-   "derniere_verif": "2026-12-18T12:11:18+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -407,11 +383,11 @@
   },
   "support": null,
   "tapis": {
-   "date_prix_connu": "2026-12-18T11:11:30+00:00",
-   "dernier_ok": "2026-12-18T11:11:30+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 32.98,
    "dernier_prix_ok": 32.98,
-   "derniere_verif": "2026-12-18T11:11:30+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": "6976376280084",
    "fraicheur": "vérifié",
@@ -432,11 +408,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -457,11 +433,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-18T12:41:20+00:00",
-   "dernier_ok": "2026-12-18T12:41:20+00:00",
+   "date_prix_connu": "2026-12-18T13:11:21+00:00",
+   "dernier_ok": "2026-12-18T13:11:21+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-18T12:41:20+00:00",
+   "derniere_verif": "2026-12-18T13:11:21+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -663,29 +639,8 @@
    "volatilite_pct": 4.0
   },
   "clavier": {
-   "ecart_eur": -12.23,
-   "ecart_pct": -17.5,
-   "historique_jours": 29,
-   "historique_suffisant": true,
-   "max7": 82.56,
-   "med30": 74.3,
-   "med7": 82.56,
-   "min30": 57.77,
-   "min30_passe": 57.77,
-   "min7": 57.77,
-   "pct7": 14.3,
-   "score": 96,
-   "score_detail": {
-    "cible": 100,
-    "mediane": 100,
-    "minimum": 100,
-    "percentile": 86
-   },
-   "sous_plafond": true,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
-   "verdict": "objectif atteint",
-   "volatilite_pct": 8.4
+   "historique_jours": 0,
+   "historique_suffisant": false
   },
   "cm": {
    "historique_jours": 0,
@@ -767,8 +722,8 @@
    "volatilite_pct": 0.0
   },
   "gpu": {
-   "ecart_eur": 553.68,
-   "ecart_pct": 55.4,
+   "ecart_eur": 486.78,
+   "ecart_pct": 48.7,
    "historique_jours": 29,
    "historique_suffisant": true,
    "max7": 1486.78,
@@ -777,17 +732,17 @@
    "min30": 1445.45,
    "min30_passe": 1445.45,
    "min7": 1445.45,
-   "pct7": 100.0,
-   "score": 6,
+   "pct7": 78.6,
+   "score": 23,
    "score_detail": {
     "cible": 0,
-    "mediane": 13,
-    "minimum": 25,
-    "percentile": 0
+    "mediane": 36,
+    "minimum": 71,
+    "percentile": 21
    },
    "sous_plafond": false,
-   "var_derniere": 66.9,
-   "var_veille": 66.9,
+   "var_derniere": -66.9,
+   "var_veille": 0.0,
    "verdict": "pas intéressant",
    "volatilite_pct": 2.7
   },
@@ -975,35 +930,38 @@
   "acc": {
    "anciens": [],
    "complet": false,
-   "htva": 684.14,
+   "htva": 626.37,
    "manquants": [
+    "G-Lab Keyz Elite 300 HE ISO FR noir",
     "Support écran BONTEC (VESA 75/100)",
     "Câble spiralé Newskill USB-C noir"
    ],
-   "tvac": 827.81,
+   "tvac": 757.91,
    "veille": null,
    "verifie": false
   },
   "general": {
    "complet": false,
-   "htva": 4153.05,
-   "tvac": 5025.19
+   "htva": 4028.38,
+   "tvac": 4874.34
   },
   "pc": {
    "anciens": [],
    "complet": false,
-   "htva": 3468.91,
+   "htva": 3402.01,
    "manquants": [
     "Gigabyte B850 AORUS STEALTH"
    ],
-   "tvac": 4197.38,
+   "tvac": 4116.43,
    "veille": null,
    "verifie": false
   }
  },
  "totaux_tous_articles": {
   "acc": {
-   "anciens": [],
+   "anciens": [
+    "G-Lab Keyz Elite 300 HE ISO FR noir"
+   ],
    "complet": false,
    "htva": 684.14,
    "manquants": [
@@ -1042,17 +1000,17 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4402.63,
-   "tvac": 5327.18
+   "htva": 4335.73,
+   "tvac": 5246.23
   },
   "pc": {
    "anciens": [
     "Gigabyte B850 AORUS STEALTH"
    ],
    "complet": true,
-   "htva": 3718.49,
+   "htva": 3651.59,
    "manquants": [],
-   "tvac": 4499.37,
+   "tvac": 4418.42,
    "verifie": false
   }
  }
