@@ -787,3 +787,13 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-19T02:11:18+00:00,alim,Coolblue (BE),disparu,,0.21,,,,,https://www.coolblue.be/fr/produit/962141/corsair-rm850e-2025-cybenetics-gold.html,HTTP 404
 2026-12-19T02:41:18+00:00,gpu,Coolblue (BE),rupture,2119.0,0.21,1751.24,OutOfStock,,ASUS TUF Gaming GeForce RTX 5070 Ti OC 16 Go,https://www.coolblue.be/fr/produit/959846/asus-tuf-gaming-geforce-rtx-5070-ti-oc-16-go.html,nom conforme (identifiant absent de la page)
 2026-12-19T02:41:18+00:00,alim,Coolblue (BE),rupture,140.0,0.21,115.7,OutOfStock,,Corsair RM850e (2025) Cybenetics Gold,https://www.coolblue.be/fr/produit/962141/corsair-rm850e-2025-cybenetics-gold.html,nom conforme
+2026-12-19T05:41:35+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00650664.html,site injoignable (ConnectTimeout)
+2026-12-19T05:41:35+00:00,gpu,Megekko (NL),sans_prix,,0.21,,,,,https://www.megekko.nl/product/1963/297119/Nvidia-Videokaarten/Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart,
+2026-12-19T05:41:35+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,site injoignable (ConnectTimeout)
+2026-12-19T05:41:35+00:00,cpu,Alternate (BE),non_conforme,9999.0,0.21,8263.64,InStock,Alternate België bv,"Pure Lian Li White R7-5090, PC gaming",https://fr.alternate.be/ALTERNATE/Pure-Lian-Li-White-R7-5090-PC-gaming/html/product/1936496,produit non conforme
+2026-12-19T05:41:35+00:00,gpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00666537.html,site injoignable (ConnectTimeout)
+2026-12-19T05:41:35+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectTimeout)
+2026-12-19T05:41:35+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectTimeout)
+2026-12-19T05:41:35+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectTimeout)
+2026-12-19T05:41:35+00:00,alim,Alternate (BE),non_conforme,119.9,0.21,99.09,OutOfStock,Alternate België bv,MAG A850GL PCIE5 BLANC alimentation modulaire 850 watt,https://fr.alternate.be/MSI/MAG-A850GL-PCIE5-BLANC-alimentation-modulaire-850-watt/html/product/1926014,produit non conforme
+2026-12-19T05:41:35+00:00,aio_tl,Alternate (BE),non_conforme,279.0,0.21,230.58,OutOfStock,Alternate België bv,"HydroShift II OLED Curved 360 Fanless, Watercooling",https://fr.alternate.be/Lian-Li/HydroShift-II-OLED-Curved-360-Fanless-Watercooling/html/product/100195871,produit non conforme
