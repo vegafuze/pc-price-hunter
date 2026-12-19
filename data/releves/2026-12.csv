@@ -851,3 +851,10 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-19T20:41:27+00:00,cache_cm,Klos2Reality,bloque,,0.21,,,,,https://klos2reality.com/products/gigabyte-motherboard-b850-x870-stealth-ice-cover,robots.txt indisponible (HTTP 429)
 2026-12-19T21:11:16+00:00,cache_boitier,Klos2Reality,ok,80.0,0.21,66.12,InStock,,Lian Li O11 Vision Compact Grommet Shroud – Black / BTF - Lian Li 8.8 Screen Shroud Kit - 3 Piece,https://klos2reality.com/products/lian-li-o11-vision-grommet-shroud,nom conforme
 2026-12-19T21:11:16+00:00,cache_cm,Klos2Reality,ok,20.0,0.21,16.53,InStock,,Gigabyte Motherboard B850/X870 Stealth/ Stealth Ice Cover – Black / Full Cover,https://klos2reality.com/products/gigabyte-motherboard-b850-x870-stealth-ice-cover,nom conforme
+2026-12-19T21:41:37+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00650664.html,site injoignable (ConnectTimeout)
+2026-12-19T21:41:37+00:00,gpu,Megekko (NL),sans_prix,,0.21,,,,,https://www.megekko.nl/product/1963/297119/Nvidia-Videokaarten/Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart,
+2026-12-19T21:41:37+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,site injoignable (ConnectTimeout)
+2026-12-19T21:41:37+00:00,gpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00666537.html,site injoignable (ConnectTimeout)
+2026-12-19T21:41:37+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectTimeout)
+2026-12-19T21:41:37+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectTimeout)
+2026-12-19T21:41:37+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectTimeout)
