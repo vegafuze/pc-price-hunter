@@ -1022,3 +1022,4 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-22T14:41:21+00:00,ram,LDLC (BE),non_conforme,145.95,0.21,120.62,OutOfStock,LDLC,Kingston FURY Beast RGB 32 Go (2 x 16 Go) DDR5 6000 MHz CL30,https://www.ldlc.com/fr-be/fiche/PB00630877.html,"prix incohérent (lot, PC complet ou accessoire ?)"
 2026-12-22T14:41:21+00:00,cadre,LDLC (BE),ok,10.9,0.21,9.01,InStock,LDLC,Thermalright AM5 Secure Frame Black,https://www.ldlc.com/fr-be/fiche/PB00581807.html,nom conforme
 2026-12-22T14:41:21+00:00,ssd,Alternate (BE),ok,369.0,0.21,304.96,InStock,Alternate België bv,990 EVO PLUS 2 To SSD,https://fr.alternate.be/Samsung/990-EVO-PLUS-2-To-SSD/html/product/100080170,nom conforme
+2026-12-22T15:41:21+00:00,casque,Coolblue (BE),ok,101.0,0.21,83.47,InStock,,Razer BlackShark V2 HyperSpeed Noir,https://www.coolblue.be/fr/produit/949887/razer-blackshark-v2-hyperspeed-noir.html,nom conforme
