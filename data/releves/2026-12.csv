@@ -1097,3 +1097,5 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-23T07:41:16+00:00,gpu,Megekko (NL),sans_prix,,0.21,,,,,https://www.megekko.nl/product/1963/297119/Nvidia-Videokaarten/Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart,
 2026-12-23T08:11:18+00:00,gpu,Megekko (NL),ok,1799.0,0.21,1486.78,InStock,,Gigabyte GeForce RTX 5070 TI AORUS MASTER 16G Videokaart,https://www.megekko.nl/product/1963/297119/Nvidia-Videokaarten/Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart,EAN vérifié
 2026-12-23T08:41:20+00:00,gpu,Grosbill,ok,1849.99,0.2,1541.66,InStock,GrosBill,Gigabyte AORUS GeForce RTX 5070 Ti MASTER 16G,https://www.grosbill.com/gigabyte-aorus-geforce-rtx-5070-ti-master-16g-151253,EAN vérifié
+2026-12-23T09:41:21+00:00,gpu,Megekko (NL),sans_prix,,0.21,,,,,https://www.megekko.nl/product/1963/297119/Nvidia-Videokaarten/Gigabyte-GeForce-RTX-5070-TI-AORUS-MASTER-16G-Videokaart,
+2026-12-23T09:41:21+00:00,ventilo_std1,Caseking (DE),ok,30.9,0.19,25.97,InStock,,"Lian Li UNI FAN TL FLEX Wireless Fan, ARGB - 120mm, black",https://www.caseking.de/en/lian-li-uni-fan-tl-flex-wireless-fan-argb-120mm-black/LULI-155.html,EAN vérifié
