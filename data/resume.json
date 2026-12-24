@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-24T22:41:18+00:00",
+ "maj": "2026-12-24T23:11:20+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -159,25 +159,25 @@
    "dernier_ok": "2026-12-24T22:41:18+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
-   "dispo": "InStock",
-   "ean": "0814256015639",
-   "fraicheur": "vérifié",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
+   "dispo": null,
+   "ean": null,
+   "fraicheur": "ancien",
    "htva": 9.01,
    "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/39/LD0006213922.jpg",
    "marchand": "LDLC (BE)",
-   "methode": "JSON-LD",
-   "mpn": "TR-AM5SF-BK",
-   "nom": "Thermalright AM5 Secure Frame Black",
-   "note": "nom conforme",
-   "prix": 10.9,
+   "methode": null,
+   "mpn": null,
+   "nom": null,
+   "note": "site injoignable (ConnectTimeout)",
+   "prix": null,
    "produit": "cadre",
-   "statut": "ok",
+   "statut": "erreur",
    "test": false,
    "tva": 0.21,
    "tva_supposee": false,
    "url": "https://www.ldlc.com/fr-be/fiche/PB00581807.html",
-   "vendeur": "LDLC"
+   "vendeur": null
   },
   "casque": {
    "date_prix_connu": "2026-12-24T21:41:14+00:00",
@@ -230,11 +230,11 @@
    "vendeur": null
   },
   "cm": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 249.58,
    "dernier_prix_ok": 249.58,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -255,11 +255,11 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "cpu": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 338.02,
    "dernier_prix_ok": 338.02,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -330,11 +330,11 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 1486.78,
    "dernier_prix_ok": 1486.78,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": "4719331355678",
    "fraicheur": "vérifié",
@@ -355,11 +355,11 @@
    "vendeur": null
   },
   "ram": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 412.4,
    "dernier_prix_ok": 412.4,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -456,11 +456,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -481,11 +481,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-24T22:41:18+00:00",
-   "dernier_ok": "2026-12-24T22:41:18+00:00",
+   "date_prix_connu": "2026-12-24T23:11:20+00:00",
+   "dernier_ok": "2026-12-24T23:11:20+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-24T22:41:18+00:00",
+   "derniere_verif": "2026-12-24T23:11:20+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -555,7 +555,7 @@
    "var_derniere": 0.0,
    "var_veille": 0.0,
    "verdict": "pas intéressant",
-   "volatilite_pct": 7.2
+   "volatilite_pct": 6.7
   },
   "boitier": {
    "ecart_eur": 17.36,
@@ -639,7 +639,7 @@
   "cadre": {
    "ecart_eur": 1.01,
    "ecart_pct": 12.6,
-   "historique_jours": 30,
+   "historique_jours": 29,
    "historique_suffisant": true,
    "max7": 9.01,
    "med30": 9.01,
@@ -666,50 +666,50 @@
    "ecart_pct": 58.7,
    "historique_jours": 24,
    "historique_suffisant": true,
-   "max7": 87.6,
+   "max7": 79.34,
    "med30": 83.47,
    "med7": 79.34,
    "min30": 79.34,
    "min30_passe": 79.34,
    "min7": 79.34,
-   "pct7": 37.5,
-   "score": 41,
+   "pct7": 50.0,
+   "score": 38,
    "score_detail": {
     "cible": 0,
     "mediane": 50,
     "minimum": 100,
-    "percentile": 62
+    "percentile": 50
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
    "var_veille": 0.0,
-   "verdict": "prix correct",
+   "verdict": "pas intéressant",
    "volatilite_pct": 4.5
   },
   "clavier": {
    "ecart_eur": 4.3,
    "ecart_pct": 6.1,
-   "historique_jours": 27,
+   "historique_jours": 28,
    "historique_suffisant": true,
    "max7": 74.3,
    "med30": 74.3,
-   "med7": 57.77,
+   "med7": 74.3,
    "min30": 57.77,
    "min30_passe": 57.77,
    "min7": 57.77,
-   "pct7": 80.0,
-   "score": 13,
+   "pct7": 70.0,
+   "score": 25,
    "score_detail": {
     "cible": 19,
-    "mediane": 0,
+    "mediane": 50,
     "minimum": 0,
-    "percentile": 20
+    "percentile": 30
    },
    "sous_plafond": true,
    "var_derniere": 0.0,
    "var_veille": 0.0,
    "verdict": "pas intéressant",
-   "volatilite_pct": 10.9
+   "volatilite_pct": 10.7
   },
   "cm": {
    "ecart_eur": 69.58,
@@ -729,9 +729,9 @@
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
-   "var_veille": null,
+   "var_veille": 0.0,
    "verdict": "pas intéressant",
-   "volatilite_pct": 1.0
+   "volatilite_pct": 0.9
   },
   "cpu": {
    "ecart_eur": 38.02,
@@ -744,19 +744,19 @@
    "min30": 313.22,
    "min30_passe": 313.22,
    "min7": 330.58,
-   "pct7": 85.7,
-   "score": 14,
+   "pct7": 78.6,
+   "score": 16,
    "score_detail": {
     "cible": 0,
     "mediane": 39,
     "minimum": 21,
-    "percentile": 14
+    "percentile": 21
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
    "var_veille": 0.0,
    "verdict": "pas intéressant",
-   "volatilite_pct": 2.8
+   "volatilite_pct": 2.7
   },
   "ecran": {
    "ecart_eur": 112.56,
@@ -817,7 +817,7 @@
    "med30": 1486.78,
    "med7": 1486.78,
    "min30": 1321.01,
-   "min30_passe": 1445.45,
+   "min30_passe": 1321.01,
    "min7": 1321.01,
    "pct7": 57.1,
    "score": 21,
@@ -828,8 +828,8 @@
     "percentile": 43
    },
    "sous_plafond": false,
-   "var_derniere": 165.77,
-   "var_veille": 0.0,
+   "var_derniere": 0.0,
+   "var_veille": 165.77,
    "verdict": "pas intéressant",
    "volatilite_pct": 3.2
   },
@@ -844,19 +844,19 @@
    "min30": 412.4,
    "min30_passe": 412.4,
    "min7": 412.4,
-   "pct7": 14.3,
-   "score": 59,
+   "pct7": 21.4,
+   "score": 58,
    "score_detail": {
     "cible": 7,
     "mediane": 100,
     "minimum": 100,
-    "percentile": 86
+    "percentile": 79
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
    "var_veille": 0.0,
    "verdict": "prix correct",
-   "volatilite_pct": 3.9
+   "volatilite_pct": 4.7
   },
   "refroidissement": {
    "ecart_eur": 15.29,
@@ -890,23 +890,23 @@
    "historique_suffisant": true,
    "max7": 112.4,
    "med30": 111.57,
-   "med7": 112.4,
+   "med7": 107.44,
    "min30": 107.44,
    "min30_passe": 107.44,
    "min7": 107.44,
-   "pct7": 21.4,
-   "score": 49,
+   "pct7": 28.6,
+   "score": 43,
    "score_detail": {
     "cible": 0,
-    "mediane": 72,
+    "mediane": 50,
     "minimum": 100,
-    "percentile": 79
+    "percentile": 71
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
    "var_veille": 0.0,
    "verdict": "prix correct",
-   "volatilite_pct": 1.5
+   "volatilite_pct": 1.6
   },
   "ssd": {
    "ecart_eur": 124.96,
@@ -919,13 +919,13 @@
    "min30": 271.9,
    "min30_passe": 271.9,
    "min7": 288.43,
-   "pct7": 85.7,
-   "score": 8,
+   "pct7": 78.6,
+   "score": 10,
    "score_detail": {
     "cible": 0,
     "mediane": 21,
     "minimum": 0,
-    "percentile": 14
+    "percentile": 21
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
@@ -1032,13 +1032,15 @@
    "tvac": 5188.24
   },
   "pc": {
-   "anciens": [],
+   "anciens": [
+    "Thermalright AM5 Secure Frame noir"
+   ],
    "complet": true,
    "htva": 3601.18,
    "manquants": [],
    "tvac": 4357.43,
-   "veille": null,
-   "verifie": true
+   "veille": 3435.41,
+   "verifie": false
   }
  },
  "totaux_tous_articles": {
@@ -1086,12 +1088,14 @@
    "tvac": 5188.24
   },
   "pc": {
-   "anciens": [],
+   "anciens": [
+    "Thermalright AM5 Secure Frame noir"
+   ],
    "complet": true,
    "htva": 3601.18,
    "manquants": [],
    "tvac": 4357.43,
-   "verifie": true
+   "verifie": false
   }
  }
 }
