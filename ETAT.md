@@ -2,7 +2,7 @@
 
 ![Récapitulatif](recap.png)
 
-**Dernière actualisation réussie : 25/12 17:30** (heure belge) · dernière exécution : 25/12 17:30
+**Dernière actualisation réussie : 25/12 17:30** (heure belge) · dernière exécution : 25/12 17:41
 
 | | HTVA | TVAC (21 %) |
 |---|---|---|
@@ -56,17 +56,6 @@ _Sans aucun prix connu (non compris même dans « tous articles ») : Support é
 
 | Marchand | Résultats |
 |---|---|
-| Alternate (BE) | ok : 20, rupture : 2, sans_prix : 1 |
-| Alternate (DE) | ok : 1, rupture : 2 |
-| Alternate (FR) | ok : 1, sans_prix : 1 |
-| Caseking (DE) | ok : 1, rupture : 1 |
-| Coolblue (BE) | ok : 3, rupture : 2 |
-| Grosbill | ok : 2 |
-| Klos2Reality | ok : 2 |
-| Komparzon (test Amazon) | bloque : 1 |
-| LDLC (BE) | erreur : 6 |
-| Maxesport | ok : 2 |
-| Megekko (NL) | sans_prix : 1 |
 
 ---
 🟢 sous la cible · 🟡 entre cible et plafond · 🔴 au-dessus du plafond · ⚪ en rupture (dernier prix connu) · score* = historique encore insuffisant (score basé sur la cible seulement).

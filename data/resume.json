@@ -26,7 +26,7 @@
    ]
   }
  ],
- "maj": "2026-12-25T16:30:38+00:00",
+ "maj": "2026-12-25T16:41:20+00:00",
  "meilleurs": {
   "aio_tl": {
    "date_prix_connu": "2026-12-25T16:30:38+00:00",
@@ -828,7 +828,7 @@
     "percentile": 0
    },
    "sous_plafond": false,
-   "var_derniere": 54.88,
+   "var_derniere": 0.0,
    "var_veille": 220.65,
    "verdict": "pas intéressant",
    "volatilite_pct": 3.2

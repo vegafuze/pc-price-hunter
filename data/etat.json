@@ -362,7 +362,7 @@
    "ts": "2026-12-25T07:41:33+00:00"
   }
  },
- "derniere_execution": "2026-12-25T16:30:38+00:00",
+ "derniere_execution": "2026-12-25T16:41:20+00:00",
  "derniere_reussite": "2026-12-25T16:30:38+00:00",
  "derniers_meilleurs": {
   "aio_sans": 230.58,
@@ -2744,45 +2744,5 @@
    "vendeur": null
   }
  },
- "sources_derniere_execution": {
-  "Alternate (BE)": {
-   "ok": 20,
-   "rupture": 2,
-   "sans_prix": 1
-  },
-  "Alternate (DE)": {
-   "ok": 1,
-   "rupture": 2
-  },
-  "Alternate (FR)": {
-   "ok": 1,
-   "sans_prix": 1
-  },
-  "Caseking (DE)": {
-   "ok": 1,
-   "rupture": 1
-  },
-  "Coolblue (BE)": {
-   "ok": 3,
-   "rupture": 2
-  },
-  "Grosbill": {
-   "ok": 2
-  },
-  "Klos2Reality": {
-   "ok": 2
-  },
-  "Komparzon (test Amazon)": {
-   "bloque": 1
-  },
-  "LDLC (BE)": {
-   "erreur": 6
-  },
-  "Maxesport": {
-   "ok": 2
-  },
-  "Megekko (NL)": {
-   "sans_prix": 1
-  }
- }
+ "sources_derniere_execution": {}
 }
