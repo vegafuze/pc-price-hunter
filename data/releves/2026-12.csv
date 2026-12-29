@@ -1497,3 +1497,9 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-29T08:41:37+00:00,cpu,Coolblue (BE),non_conforme,4819.0,0.21,3982.64,InStock,,Cobalt x Powered by MSI - Tier 3 - RTX 5080 - Ryzen 7 9800X3D - 32 Go - 2 To SSD,https://www.coolblue.be/fr/produit/987239/cobalt-x-powered-by-msi-tier-3-rtx-5080-ryzen-7-9800x3d-32-go-2-to-ssd.html,produit non conforme
 2026-12-29T08:41:37+00:00,souris,Coolblue (BE),ok,130.0,0.21,107.44,InStock,,Razer Viper V3 Pro Souris Gamer Sans Fil Noir,https://www.coolblue.be/fr/produit/953160/razer-viper-v3-pro-souris-gamer-sans-fil-noir.html,nom conforme (identifiant absent de la page)
 2026-12-29T08:41:37+00:00,souris,Coolblue (BE),non_conforme,151.0,0.21,124.79,InStock,,Razer Viper V3 Pro Souris Gamer Sans Fil - Counter Strike 2 Edition,https://www.coolblue.be/fr/produit/986888/razer-viper-v3-pro-souris-gamer-sans-fil-counter-strike-2-edition.html,produit non conforme
+2026-12-29T19:41:46+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00650664.html,site injoignable (ConnectTimeout)
+2026-12-29T19:41:46+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,site injoignable (ConnectTimeout)
+2026-12-29T19:41:46+00:00,gpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00666537.html,site injoignable (ConnectTimeout)
+2026-12-29T19:41:46+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectTimeout)
+2026-12-29T19:41:46+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectTimeout)
+2026-12-29T19:41:46+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectTimeout)
