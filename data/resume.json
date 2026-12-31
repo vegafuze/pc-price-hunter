@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-31T03:41:17+00:00",
+ "maj": "2026-12-31T04:11:36+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,11 +155,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -230,22 +230,22 @@
    "vendeur": null
   },
   "cm": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
-   "dernier_prix_connu": 249.58,
-   "dernier_prix_ok": 249.58,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
+   "dernier_prix_connu": 251.26,
+   "dernier_prix_ok": 251.26,
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
-   "htva": 249.58,
+   "htva": 251.26,
    "image": "https://www.alternate.de/p/600x600/7/5/GIGABYTE_B850_AORUS_STEALTH__Mainboard@@100175457.jpg",
    "marchand": "Alternate (DE)",
    "methode": "JSON-LD",
    "mpn": "B850 AORUS STEALTH",
    "nom": "B850 AORUS STEALTH, Mainboard",
    "note": "nom conforme (identifiant absent de la page)",
-   "prix": 297.0,
+   "prix": 299.0,
    "produit": "cm",
    "statut": "ok",
    "test": false,
@@ -255,11 +255,11 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "cpu": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 371.07,
    "dernier_prix_ok": 371.07,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -330,11 +330,11 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 1541.66,
    "dernier_prix_ok": 1541.66,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": "4719331355678",
    "fraicheur": "vérifié",
@@ -355,11 +355,11 @@
    "vendeur": "GrosBill"
   },
   "ram": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 412.4,
    "dernier_prix_ok": 412.4,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -405,11 +405,11 @@
    "vendeur": null
   },
   "ssd": {
-   "date_prix_connu": "2026-12-31T03:11:14+00:00",
-   "dernier_ok": "2026-12-31T03:11:14+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 304.96,
    "dernier_prix_ok": 304.96,
-   "derniere_verif": "2026-12-31T03:11:14+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -456,11 +456,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -481,11 +481,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-31T03:41:17+00:00",
-   "dernier_ok": "2026-12-31T03:41:17+00:00",
+   "date_prix_connu": "2026-12-31T04:11:36+00:00",
+   "dernier_ok": "2026-12-31T04:11:36+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-31T03:41:17+00:00",
+   "derniere_verif": "2026-12-31T04:11:36+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -712,8 +712,8 @@
    "volatilite_pct": 10.7
   },
   "cm": {
-   "ecart_eur": 69.58,
-   "ecart_pct": 38.7,
+   "ecart_eur": 71.26,
+   "ecart_pct": 39.6,
    "historique_jours": 12,
    "historique_suffisant": true,
    "max7": 249.58,
@@ -722,17 +722,17 @@
    "min30": 245.38,
    "min30_passe": 245.38,
    "min7": 249.58,
-   "pct7": 50.0,
-   "score": 35,
+   "pct7": 100.0,
+   "score": 21,
    "score_detail": {
     "cible": 0,
-    "mediane": 50,
-    "minimum": 83,
-    "percentile": 50
+    "mediane": 47,
+    "minimum": 76,
+    "percentile": 0
    },
    "sous_plafond": false,
-   "var_derniere": 0.0,
-   "var_veille": 0.0,
+   "var_derniere": 1.68,
+   "var_veille": 1.68,
    "verdict": "pas intéressant",
    "volatilite_pct": 0.8
   },
@@ -1031,15 +1031,15 @@
   },
   "general": {
    "complet": false,
-   "htva": 4374.9,
-   "tvac": 5293.63
+   "htva": 4376.58,
+   "tvac": 5295.66
   },
   "pc": {
    "anciens": [],
    "complet": true,
-   "htva": 3689.11,
+   "htva": 3690.79,
    "manquants": [],
-   "tvac": 4463.82,
+   "tvac": 4465.86,
    "veille": 3675.06,
    "verifie": true
   }
@@ -1085,15 +1085,15 @@
   ],
   "general": {
    "complet": false,
-   "htva": 4374.9,
-   "tvac": 5293.63
+   "htva": 4376.58,
+   "tvac": 5295.66
   },
   "pc": {
    "anciens": [],
    "complet": true,
-   "htva": 3689.11,
+   "htva": 3690.79,
    "manquants": [],
-   "tvac": 4463.82,
+   "tvac": 4465.86,
    "verifie": true
   }
  }
