@@ -26,14 +26,14 @@
    ]
   }
  ],
- "maj": "2026-12-31T22:41:14+00:00",
+ "maj": "2026-12-31T23:11:12+00:00",
  "meilleurs": {
   "aio_tl": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 280.17,
    "dernier_prix_ok": 280.17,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -54,11 +54,11 @@
    "vendeur": "Alternate België bv"
   },
   "alim": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 94.96,
    "dernier_prix_ok": 94.96,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -79,11 +79,11 @@
    "vendeur": "Alternate België bv"
   },
   "boitier": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 107.36,
    "dernier_prix_ok": 107.36,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -105,11 +105,11 @@
   },
   "cable": null,
   "cache_boitier": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 66.12,
    "dernier_prix_ok": 66.12,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -130,11 +130,11 @@
    "vendeur": null
   },
   "cache_cm": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 16.53,
    "dernier_prix_ok": 16.53,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -155,11 +155,11 @@
    "vendeur": null
   },
   "cadre": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 9.01,
    "dernier_prix_ok": 9.01,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": "0814256015639",
    "fraicheur": "vérifié",
@@ -230,11 +230,11 @@
    "vendeur": null
   },
   "cm": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 251.26,
    "dernier_prix_ok": 251.26,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -255,11 +255,11 @@
    "vendeur": "ALTERNATE GmbH"
   },
   "cpu": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 371.07,
    "dernier_prix_ok": 371.07,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -330,11 +330,11 @@
    "vendeur": "Alternate België bv"
   },
   "gpu": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 1541.66,
    "dernier_prix_ok": 1541.66,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": "4719331355678",
    "fraicheur": "vérifié",
@@ -355,11 +355,11 @@
    "vendeur": "GrosBill"
   },
   "ram": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 412.4,
    "dernier_prix_ok": 412.4,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -405,11 +405,11 @@
    "vendeur": null
   },
   "ssd": {
-   "date_prix_connu": "2026-12-31T22:11:15+00:00",
-   "dernier_ok": "2026-12-31T22:11:15+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 304.96,
    "dernier_prix_ok": 304.96,
-   "derniere_verif": "2026-12-31T22:11:15+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -456,11 +456,11 @@
    "vendeur": null
   },
   "ventilo_inv3": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 82.56,
    "dernier_prix_ok": 82.56,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -481,11 +481,11 @@
    "vendeur": "Alternate België bv"
   },
   "ventilo_std1": {
-   "date_prix_connu": "2026-12-31T22:41:14+00:00",
-   "dernier_ok": "2026-12-31T22:41:14+00:00",
+   "date_prix_connu": "2026-12-31T23:11:12+00:00",
+   "dernier_ok": "2026-12-31T23:11:12+00:00",
    "dernier_prix_connu": 25.61,
    "dernier_prix_ok": 25.61,
-   "derniere_verif": "2026-12-31T22:41:14+00:00",
+   "derniere_verif": "2026-12-31T23:11:12+00:00",
    "dispo": "InStock",
    "ean": null,
    "fraicheur": "vérifié",
@@ -540,22 +540,22 @@
    "max7": 94.96,
    "med30": 94.96,
    "med7": 94.96,
-   "min30": 90.75,
-   "min30_passe": 90.75,
+   "min30": 94.96,
+   "min30_passe": 94.96,
    "min7": 94.96,
    "pct7": 50.0,
-   "score": 31,
+   "score": 38,
    "score_detail": {
     "cible": 0,
     "mediane": 50,
-    "minimum": 54,
+    "minimum": 100,
     "percentile": 50
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
    "var_veille": 0.0,
    "verdict": "pas intéressant",
-   "volatilite_pct": 0.8
+   "volatilite_pct": 0.0
   },
   "boitier": {
    "ecart_eur": 17.36,
@@ -666,25 +666,25 @@
    "ecart_pct": 60.3,
    "historique_jours": 24,
    "historique_suffisant": true,
-   "max7": 79.34,
+   "max7": 80.17,
    "med30": 82.64,
    "med7": 79.34,
    "min30": 79.34,
    "min30_passe": 79.34,
    "min7": 79.34,
-   "pct7": 100.0,
-   "score": 22,
+   "pct7": 92.9,
+   "score": 24,
    "score_detail": {
     "cible": 0,
     "mediane": 45,
     "minimum": 90,
-    "percentile": 0
+    "percentile": 7
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
    "var_veille": 0.83,
    "verdict": "pas intéressant",
-   "volatilite_pct": 3.1
+   "volatilite_pct": 3.2
   },
   "clavier": {
    "ecart_eur": 4.3,
@@ -716,25 +716,25 @@
    "ecart_pct": 39.6,
    "historique_jours": 12,
    "historique_suffisant": true,
-   "max7": 249.58,
+   "max7": 251.26,
    "med30": 249.58,
    "med7": 249.58,
    "min30": 245.38,
    "min30_passe": 245.38,
    "min7": 249.58,
-   "pct7": 100.0,
-   "score": 21,
+   "pct7": 92.9,
+   "score": 23,
    "score_detail": {
     "cible": 0,
     "mediane": 47,
     "minimum": 76,
-    "percentile": 0
+    "percentile": 7
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
    "var_veille": 1.68,
    "verdict": "pas intéressant",
-   "volatilite_pct": 0.8
+   "volatilite_pct": 0.7
   },
   "cpu": {
    "ecart_eur": 71.07,
@@ -742,24 +742,24 @@
    "historique_jours": 30,
    "historique_suffisant": true,
    "max7": 371.07,
-   "med30": 337.75,
+   "med30": 338.02,
    "med7": 357.02,
    "min30": 329.75,
    "min30_passe": 329.75,
    "min7": 338.02,
-   "pct7": 92.9,
-   "score": 8,
+   "pct7": 85.7,
+   "score": 10,
    "score_detail": {
     "cible": 0,
     "mediane": 30,
     "minimum": 0,
-    "percentile": 7
+    "percentile": 14
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
-   "var_veille": 14.05,
+   "var_veille": 0.0,
    "verdict": "pas intéressant",
-   "volatilite_pct": 3.1
+   "volatilite_pct": 3.5
   },
   "ecran": {
    "ecart_eur": 112.56,
@@ -818,17 +818,17 @@
    "historique_suffisant": true,
    "max7": 1541.66,
    "med30": 1486.78,
-   "med7": 1486.78,
+   "med7": 1541.66,
    "min30": 1321.01,
    "min30_passe": 1321.01,
    "min7": 1486.78,
-   "pct7": 78.6,
-   "score": 12,
+   "pct7": 71.4,
+   "score": 17,
    "score_detail": {
     "cible": 0,
-    "mediane": 32,
+    "mediane": 50,
     "minimum": 0,
-    "percentile": 21
+    "percentile": 29
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
@@ -859,12 +859,12 @@
    "var_derniere": 0.0,
    "var_veille": 0.0,
    "verdict": "prix correct",
-   "volatilite_pct": 7.3
+   "volatilite_pct": 7.6
   },
   "refroidissement": {
    "ecart_eur": 15.29,
    "ecart_pct": 3.6,
-   "historique_jours": 29,
+   "historique_jours": 30,
    "historique_suffisant": true,
    "max7": 445.29,
    "med30": 445.29,
@@ -897,18 +897,18 @@
    "min30": 106.61,
    "min30_passe": 106.61,
    "min7": 106.61,
-   "pct7": 35.7,
-   "score": 41,
+   "pct7": 42.9,
+   "score": 39,
    "score_detail": {
     "cible": 0,
     "mediane": 50,
     "minimum": 100,
-    "percentile": 64
+    "percentile": 57
    },
    "sous_plafond": false,
    "var_derniere": 0.0,
    "var_veille": 0.0,
-   "verdict": "prix correct",
+   "verdict": "pas intéressant",
    "volatilite_pct": 2.2
   },
   "ssd": {
@@ -968,7 +968,7 @@
   "ventilo_inv3": {
    "ecart_eur": 7.56,
    "ecart_pct": 10.1,
-   "historique_jours": 29,
+   "historique_jours": 30,
    "historique_suffisant": true,
    "max7": 82.56,
    "med30": 82.56,
@@ -993,7 +993,7 @@
   "ventilo_std1": {
    "ecart_eur": 3.11,
    "ecart_pct": 13.8,
-   "historique_jours": 29,
+   "historique_jours": 30,
    "historique_suffisant": true,
    "max7": 25.61,
    "med30": 25.61,
@@ -1040,7 +1040,7 @@
    "htva": 3690.79,
    "manquants": [],
    "tvac": 4465.86,
-   "veille": 3675.06,
+   "veille": 3689.11,
    "verifie": true
   }
  },
