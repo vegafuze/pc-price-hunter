@@ -17,3 +17,9 @@ ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2027-01-01T10:11:16+00:00,alim,Alternate (BE),non_conforme,129.9,0.21,107.36,InStock,Alternate België bv,Pure Power 13 M alimentation modulaire 850 watt,https://fr.alternate.be/be-quiet/Pure-Power-13-M-alimentation-modulaire-850-watt/html/product/100136409,produit non conforme
 2027-01-01T12:41:12+00:00,casque,Coolblue (BE),ok,109.0,0.21,90.08,InStock,,Razer BlackShark V2 HyperSpeed Noir,https://www.coolblue.be/fr/produit/949887/razer-blackshark-v2-hyperspeed-noir.html,nom conforme
 2027-01-01T16:41:16+00:00,casque,Coolblue (BE),ok,97.0,0.21,80.17,InStock,,Razer BlackShark V2 HyperSpeed Noir,https://www.coolblue.be/fr/produit/949887/razer-blackshark-v2-hyperspeed-noir.html,nom conforme
+2027-01-01T22:41:35+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00650664.html,site injoignable (ConnectTimeout)
+2027-01-01T22:41:35+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,site injoignable (ConnectTimeout)
+2027-01-01T22:41:35+00:00,gpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00666537.html,site injoignable (ConnectTimeout)
+2027-01-01T22:41:35+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectTimeout)
+2027-01-01T22:41:35+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectTimeout)
+2027-01-01T22:41:35+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectTimeout)
