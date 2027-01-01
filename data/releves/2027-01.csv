@@ -1,3 +1,9 @@
 ts,produit,marchand,statut,prix_affiche,tva,htva,dispo,vendeur,nom,url,note
 2026-12-31T23:41:18+00:00,ram,Alternate (BE),ok,539.0,0.21,445.45,InStock,Alternate België bv,Vengeance RGB 32 Go DDR5-5600 (2x 16 Go) mémoire vive,https://fr.alternate.be/Corsair/Vengeance-RGB-32-Go-DDR5-5600-2x-16-Go-m%C3%A9moire-vive/html/product/1875672,nom conforme
 2027-01-01T00:11:18+00:00,ssd,Alternate (BE),ok,389.0,0.21,321.49,InStock,Alternate België bv,990 EVO PLUS 2 To SSD,https://fr.alternate.be/Samsung/990-EVO-PLUS-2-To-SSD/html/product/100080170,nom conforme
+2027-01-01T09:11:40+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00650664.html,site injoignable (ConnectTimeout)
+2027-01-01T09:11:40+00:00,cpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00664304.html,site injoignable (ConnectTimeout)
+2027-01-01T09:11:40+00:00,gpu,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00666537.html,site injoignable (ConnectTimeout)
+2027-01-01T09:11:40+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630878.html,site injoignable (ConnectTimeout)
+2027-01-01T09:11:40+00:00,ram,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00630877.html,site injoignable (ConnectTimeout)
+2027-01-01T09:11:40+00:00,cadre,LDLC (BE),erreur,,0.21,,,,,https://www.ldlc.com/fr-be/fiche/PB00581807.html,site injoignable (ConnectTimeout)
